@@ -85,3 +85,35 @@
 .btn-product:hover { border-color: var(--accent-warm); color: var(--accent); }
 .btn-product.primary { background: #FF9900; border-color: #FF9900; color: #111; font-weight: 700; }
 .btn-product.primary:hover { opacity: 0.85; color: #111; }
+
+/* ===== 比較記事 JSON（第3段階・2026-12-07）: render-compare-body.mjs が使う ===== */
+/* 製品数に合わせた列数（2製品は上の既定のまま）。比較カードはスマホでは1列のまま */
+.hero-strip.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.hero-strip.cols-4 { grid-template-columns: repeat(4, 1fr); }
+@media(min-width:701px){
+  .compare-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+  .compare-grid.cols-4 { grid-template-columns: repeat(2, 1fr); }
+}
+/* 比較カードの商品画像の上限（rules-articles.md 2026-07-23。縦長の写真がカード幅いっぱいに巨大表示されないように） */
+.compare-card img { height: 220px; object-fit: contain; }
+@media(max-width:700px){ .compare-card img { height: 120px; } } /* スマホは画像を左104pxの列に置くので、高さも詰める */
+/* 表の製品列を同じ幅にする（自動だと文字の多い列に幅が寄り、短い値の列で「マイ／コン」のように1語が折れる）。
+   項目名の列は 8em。スマホ（600px以下）は style.css のカード表示になるので影響しない */
+.compare-table { table-layout: fixed; }
+.compare-table thead th:first-child { width: 8em; }
+.compare-table tbody th { white-space: normal; }
+/* 用途で選ぶ型（best:false）: 表の2列目を金色にしない */
+.compare-table-wrap.no-best .compare-table th:nth-child(2), .compare-table-wrap.no-best .compare-table td:nth-child(2) { background: var(--surface); }
+.compare-table-wrap.no-best .compare-table thead th:nth-child(2) { background: var(--bg2); }
+/* 全製品の購入リンク（rules-articles.md 2026-07-17。基準 articles/cordless-pressure-washer-comparison-review.html） */
+.final-cta { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 22px 24px; margin: 0 0 8px; }
+.final-cta-label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.16em; color: var(--text-sub); margin: 0 0 4px; }
+.final-cta ul { list-style: none; margin: 0; padding: 0; }
+.final-cta li { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 14px 0; border-bottom: 1px solid var(--border); }
+.final-cta li:last-child { border-bottom: none; padding-bottom: 4px; }
+.final-cta .fc-name { font-size: 0.85rem; font-weight: 700; flex: 1 1 14em; line-height: 1.5; }
+.final-cta .fc-name small { display: block; font-weight: 400; font-size: 0.75rem; color: var(--text-sub); }
+.btn-product.rakuten { background: #bf0000; border-color: #bf0000; color: #fff; font-weight: 700; }
+.btn-product.rakuten:hover { opacity: 0.85; color: #fff; }
+.product-cta .btn-product + .btn-product { margin-left: 8px; }
+@media(max-width:700px){ .final-cta { padding: 18px 16px; } .final-cta .fc-name { flex-basis: 100%; } .product-cta .btn-product + .btn-product { margin: 8px 0 0; } }

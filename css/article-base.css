@@ -77,3 +77,25 @@
 .breadcrumb a { color: var(--text-muted); }
 .breadcrumb a:hover { color: var(--accent); }
 .breadcrumb span { margin: 0 6px; }
+
+/* ===== 記事 JSON 第2段階（2026-12-07）: 目次・よくある質問・向いていない人 =====
+   render-article-body.mjs が出す部品。色・角丸は :root トークンと既存カードと同じ値だけを使う。 */
+.article-body h2[id] { scroll-margin-top: 76px; } /* 固定ヘッダー60px＋余白。目次から飛んだ見出しが隠れないように */
+.article-toc { background: var(--bg2); border: 1px solid var(--border); border-radius: 12px; padding: 18px 24px; margin: 0 0 32px; }
+.article-toc-title { font-size: 0.85rem; font-weight: 700; color: var(--text-muted); letter-spacing: 0.06em; margin-bottom: 8px !important; }
+.article-toc ol { margin: 0; padding-left: 1.5em; }
+.article-toc li { font-size: 0.92rem; line-height: 1.6; }
+.article-toc li::marker { color: var(--text-muted); }
+.article-toc a { display: block; padding: 4px 0; color: var(--text); text-decoration: none; }
+.article-toc a:hover { color: var(--accent); text-decoration: underline; }
+.faq-list { display: flex; flex-direction: column; gap: 10px; margin: 0 0 32px; }
+.faq-item { background: var(--bg2); border: 1px solid var(--border); border-radius: 10px; }
+.faq-item summary { position: relative; display: block; list-style: none; cursor: pointer; padding: 14px 44px 14px 18px; font-weight: 700; font-size: 0.95rem; line-height: 1.6; border-radius: 10px; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::before { content: "Q."; color: var(--accent); margin-right: 0.4em; }
+.faq-item summary::after { content: "+"; position: absolute; right: 18px; top: 50%; transform: translateY(-50%); font-size: 1.2rem; font-weight: 400; color: var(--text-muted); }
+.faq-item[open] summary::after { content: "−"; }
+.faq-item summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.faq-a { padding: 0 18px 4px; }
+.faq-a p { font-size: 0.93rem; line-height: 1.85; margin-bottom: 12px; }
+.fit-list.not-fit li::before { content: "—"; color: var(--text-muted); font-weight: 400; }
