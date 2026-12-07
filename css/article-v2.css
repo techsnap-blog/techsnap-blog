@@ -52,6 +52,7 @@
 /* ---- 4. 長所と短所：左右に並べる（色は --green / --gold の薄い面だけ。原色は使わない） ---- */
 .pv-pc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: start; }
 .pv-pc-col { border-radius: 12px; padding: 20px 22px; border: 1px solid var(--border); }
+.pv-pc-col.pros, .pv-pc-col.cons { background: var(--surface); } /* color-mix 非対応のブラウザ用 */
 .pv-pc-col.pros { background: color-mix(in srgb, var(--green) 7%, var(--surface)); }
 .pv-pc-col.cons { background: color-mix(in srgb, var(--gold) 8%, var(--surface)); }
 .pv-wrap .article-body .pv-pc-col h2 { font-size: 1.05rem; padding-left: 12px; margin-bottom: 14px; }
@@ -88,6 +89,9 @@
   .pv-hero { grid-template-columns: minmax(0, 1fr); gap: 20px; }
 }
 @media (max-width: 640px) {
+  /* 外枠の左右の余白（20px・背景なし）は .container の 24px と重なるだけなので外し、章のカードの余白に回す。
+     外さないと、カードの内側の幅が v2 以前より 32px 狭くなり、3列の表で英単語が途中で折れる（2026-12-08 精査） */
+  .article-wrap.has-sidebar.pv-wrap { padding-left: 0; padding-right: 0; }
   .pv-wrap .article-body .pv-panel:not(.pv-lead) { padding: 20px 16px; border-radius: 12px; }
   .pv-pc, .pv-specs { grid-template-columns: minmax(0, 1fr); }
   /* 長所と短所は「カードの中のカード」にすると文字の幅が狭くなるので、外側のカードを外す */

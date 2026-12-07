@@ -1,6 +1,6 @@
 /* TechSnap 記事ページ v2：目次バー（.pv-tabs）で、いま読んでいる章のリンクに .is-current を付ける。
    「上端が目次バーの下（画面上から140px）を過ぎた最後の章」を現在の章とする。
-   章は scripts/article-v2-layout.mjs が付けた id（sec-N・pv-summary）。目次バーの横スクロールだけを動かし、ページは動かさない。 */
+   リンク先は scripts/article-v2-layout.mjs が付けた id（sec-N・pv-sec-N・pv-summary、または見出しに元からある id）。目次バーの横スクロールだけを動かし、ページは動かさない。 */
 (function () {
   var nav = document.querySelector('.pv-tabs');
   if (!nav) return;
@@ -23,7 +23,8 @@
     if (!pick) return;
     pick.classList.add('is-current');
     pick.setAttribute('aria-current', 'true');
-    var left = pick.offsetLeft - nav.offsetLeft;
+    // 目次バーの中での位置（offsetLeft は基準の要素が場合で変わるので、画面上の位置の差で測る）
+    var left = pick.getBoundingClientRect().left - nav.getBoundingClientRect().left + nav.scrollLeft;
     if (left < nav.scrollLeft || left + pick.offsetWidth > nav.scrollLeft + nav.clientWidth) nav.scrollLeft = left - 16;
   }
   var queued = false;
