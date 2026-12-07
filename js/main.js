@@ -20,8 +20,24 @@
   /* ------ Mobile menu ------ */
   const toggle    = document.querySelector('.menu-toggle');
   const mobileNav = document.querySelector('.mobile-nav');
+  /* 開閉状態を aria-expanded で読み上げに伝え、Escで閉じられるようにする。
+     開閉は必ず setMenuOpen を通す（メニュー内リンクで閉じる処理も含む）。 */
+  function setMenuOpen(open) {
+    if (!toggle || !mobileNav) return;
+    mobileNav.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+  }
   if (toggle && mobileNav) {
-    toggle.addEventListener('click', () => mobileNav.classList.toggle('open'));
+    if (!mobileNav.id) mobileNav.id = 'mobile-nav';
+    toggle.setAttribute('aria-controls', mobileNav.id);
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.addEventListener('click', () => setMenuOpen(!mobileNav.classList.contains('open')));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && mobileNav.classList.contains('open')) {
+        setMenuOpen(false);
+        toggle.focus();
+      }
+    });
   }
 
   /* ------ カードのスコアを1本の極細ラインで可視化 ------
@@ -76,7 +92,7 @@
   document.querySelectorAll('a[href="#categories"]').forEach(link => {
     link.addEventListener('click', (e) => {
       e.preventDefault();
-      if (mobileNav) mobileNav.classList.remove('open');
+      setMenuOpen(false);
       advanceCategory();
       const target = document.getElementById('categories');
       if (!target) return;
@@ -110,7 +126,7 @@
   document.querySelectorAll('a[href="#reviews"]').forEach(link => {
     link.addEventListener('click', (e) => {
       e.preventDefault();
-      if (mobileNav) mobileNav.classList.remove('open');
+      setMenuOpen(false);
       updateArticleVisibility({ forceReveal: true, animate: true, animateAll: true });
       scrollToListTop();
     });
@@ -123,7 +139,7 @@
     link.addEventListener('click', (e) => {
       if (!comparisonsSection) return;   /* 比較記事0件でセクションが無い場合は既定動作 */
       e.preventDefault();
-      if (mobileNav) mobileNav.classList.remove('open');
+      setMenuOpen(false);
       scrollToComparisons();
     });
   });
@@ -295,10 +311,23 @@
 
     q: (card, value) => {
       if (!value) return true;
-      if (!card.dataset.searchText) card.dataset.searchText = card.textContent.toLowerCase();
-      return card.dataset.searchText.includes(value);
+      let text = searchTextCache.get(card);
+      if (text === undefined) {
+        text = normalizeSearch(card.textContent);
+        searchTextCache.set(card, text);
+      }
+      return text.includes(value);
     },
   };
+
+  /* 検索語とカード本文を同じ形にそろえる。NFKC で全角英数字・半角カナを
+     通常の形へ寄せる（日本語入力のまま「ＡＮＫＥＲ」と打っても anker に当たる）。
+     本文はカードごとに1度だけ作り、DOM属性ではなく WeakMap に持つ
+     （以前は data-search-text 属性へ全カードの本文を書き込んでいた）。 */
+  const searchTextCache = new WeakMap();
+  function normalizeSearch(s) {
+    return String(s).normalize('NFKC').toLowerCase();
+  }
 
   /* data-price のパース結果はカードごとに1度だけ計算して使い回す
      （フィルタ切替のたびに全カードを再パースしない）。 */
@@ -488,7 +517,7 @@
     searchInput.addEventListener('input', () => {
       clearTimeout(searchDebounce);
       searchDebounce = setTimeout(() => {
-        const q = searchInput.value.trim().toLowerCase();
+        const q = normalizeSearch(searchInput.value).trim();
         if (q === filterState.q) return;
         filterState.q = q;
         articlesExpanded = false;
@@ -510,7 +539,21 @@
     if (!link) return;
     card.addEventListener('click', (e) => {
       if (e.target.closest('a')) return; /* タイトルリンク自身のクリックはそのまま任せる */
+      /* 抜粋などの文字を選択しただけのときは遷移しない */
+      const sel = window.getSelection && window.getSelection();
+      if (sel && !sel.isCollapsed && card.contains(sel.anchorNode)) return;
+      /* Ctrl/⌘/Shift+クリックは通常のリンクと同じく新しいタブで開く */
+      if (e.ctrlKey || e.metaKey || e.shiftKey) {
+        window.open(link.href, '_blank', 'noopener');
+        return;
+      }
       window.location.href = link.href;
+    });
+    /* ホイール（中ボタン）クリックも新しいタブで開く */
+    card.addEventListener('auxclick', (e) => {
+      if (e.button !== 1 || e.target.closest('a')) return;
+      e.preventDefault();
+      window.open(link.href, '_blank', 'noopener');
     });
   });
 
@@ -701,10 +744,13 @@
     /* Hero タイトルのopacityフェードはCSS(.hero-text-overlay.is-hidden)＋
        スクロールリスナー側で確実に処理するため、GSAPでの重複制御は行わない。 */
 
-    /* Scrollヒント: スクロール開始直後に消える */
+    /* Scrollヒント: スクロール開始直後に消える。
+       ヒントはCSSの点滅アニメ(scrollBounce)が opacity を毎フレーム上書きするため、
+       GSAPの opacity だけでは消えない（スクロール後も記事の隙間で点滅が続いていた）。
+       autoAlpha で終点に visibility:hidden を付けて確実に消す（2026-12-03）。 */
     if (heroHint) {
       gsap.to(heroHint, {
-        opacity: 0,
+        autoAlpha: 0,
         ease: 'none',
         scrollTrigger: {
           trigger: document.body,
@@ -834,7 +880,11 @@
        スクロールし直す（Lenisの内部位置とscrollYを同期させ、以後の
        ScrollTrigger.update自動発火を保証するため）。 */
     if (location.hash) {
-      const hashTarget = document.querySelector(location.hash);
+      /* querySelector(location.hash) は「#2026」のような数字始まりや記号入りの
+         ハッシュで SyntaxError を投げるため、id として引く（%エンコードも戻す）。 */
+      let hashId = location.hash.slice(1);
+      try { hashId = decodeURIComponent(hashId); } catch (e) { /* 不正な%列はそのまま */ }
+      const hashTarget = hashId ? document.getElementById(hashId) : null;
       if (hashTarget) {
         /* ハッシュ遷移では着地点のカードが即座に見えている必要があるため、
            コンテンツ側ScrollTriggerの生成を遅らせずここで確定させる
@@ -852,12 +902,11 @@
   }
 
   /* ------ Init ------ */
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => {
-      window.addEventListener('load', initScrollAnimations);
-    });
+  /* load 済み（readyState==='complete'）で読まれた場合は load を待つと永久に始まらないため即実行 */
+  if (document.readyState === 'complete') {
+    initScrollAnimations();
   } else {
-    window.addEventListener('load', initScrollAnimations);
+    window.addEventListener('load', initScrollAnimations, { once: true });
   }
 
 })();

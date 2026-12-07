@@ -70,7 +70,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="css/style.css?v=27">
+  <link rel="stylesheet" href="css/style.css?v=28">
   <link rel="stylesheet" href="css/hero-tilt.css?v=1">
   <!-- Hero見出し登場アニメーションのFOUC防止 ＋ intro完了シグナルの定義。
        ------------------------------------------------------------------
@@ -87,7 +87,9 @@
   <script>
     (function () {
       var d = document.documentElement;
-      d.classList.add('hero-intro-pending');
+      /* js: 記事カードの「最初は透明→JSで表示」をJSが動く時だけにする印（style.css）。
+         JS無効の閲覧・クローラーでもカードが透明のまま隠れないようにする。 */
+      d.classList.add('js', 'hero-intro-pending');
       setTimeout(function () { d.classList.remove('hero-intro-pending'); }, 2500);
 
       /* intro完了の唯一の発火口。何度呼ばれても1回しか発行しない。 */
@@ -130,7 +132,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- ScrollTrigger / Lenis はcdnjsのままなので接続を先行確立する（初回表示短縮）。 -->
+  <!-- ScrollTrigger はcdnjsのままなので接続を先行確立する（初回表示短縮）。 -->
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 
@@ -148,12 +150,14 @@
        「GSAP本体1本の取得」だけを待つようになり、ScrollTrigger/Lenisの取得完了を
        待たなくなる（＝初回のもたつき解消）。GSAPの後・intro開始時にgsapが必要という
        契約は維持している。 -->
-  <script src="js/hero-title-intro.js?v=7" defer></script>
+  <script src="js/hero-title-intro.js?v=8" defer></script>
   <script src="js/hero-tilt.js?v=4" defer></script>
 
-  <!-- スクロール演出用（見出し表示の律速ではない）。 -->
+  <!-- スクロール演出用（見出し表示の律速ではない）。
+       2026-12-03: 同じ場所にあった lenis 1.1.9 の読み込みを削除した。cdnjs に lenis は
+       存在せず毎回404で、Lenis は一度も動いていなかった（main.js は Lenis が無いとき
+       ネイティブスクロールで動く作り）。見た目・操作は削除前と同じ。 -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/lenis/1.1.9/lenis.min.js" defer></script>
   <link rel="icon" href="/techsnap-blog/images/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/techsnap-blog/images/icon.svg">
 </head>
@@ -306,7 +310,7 @@
             <div class="card-body">
               <div class="card-meta">
                 <span class="tag">白物家電</span>
-                <span class="date">2026年11月28日</span>
+                <span class="date">2026.11.28</span>
               </div>
               <h3><a href="articles/amovo-usb-blanket-pj-01-review.html">電気ブランケットのおすすめは？AMOVO PJ-01レビュー｜USB式で羽織れる、電気代と洗濯の注意点</a></h3>
               <p class="card-excerpt">USB給電で羽織って使える電気ブランケット。ひざ掛け・敷き毛布との違い、電気代の目安、丸洗いと低温やけどの注意点を整理しました。</p>
@@ -2377,7 +2381,7 @@
 
   </div><!-- /content-section -->
 
-  <script src="js/main.js?v=19"></script>
+  <script src="js/main.js?v=20"></script>
 </body>
 </html>
 <!-- deploy refresh 2026-07-06 -->

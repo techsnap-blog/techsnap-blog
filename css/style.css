@@ -594,9 +594,13 @@ img { max-width: 100%; display: block; }
     box-shadow 0.35s,
     border-color 0.35s;
   cursor: pointer;
+  will-change: transform, opacity;
+}
+/* 「最初は透明」はJSが動くときだけ（html.js は index.html の head 内スクリプトが付ける）。
+   JS無効の閲覧・クローラーではカードが透明のまま隠れない（2026-12-03）。 */
+.js .article-card {
   opacity: 0;
   transform: translateY(28px);
-  will-change: transform, opacity;
 }
 .article-card.visible {
   opacity: 1; transform: translateY(0);

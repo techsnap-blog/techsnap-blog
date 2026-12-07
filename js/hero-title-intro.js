@@ -56,8 +56,11 @@
      Webフォント――Inter各ウェイト・Noto各ウェイト――の完了まで待ってしまい、
      Heroの登場が回線状況に引きずられる）。
      指定文字列は h1 の実テキストのみ。CSSの .hero-text-overlay h1 と
-     一致するファミリ／ウェイトを書くこと（font-weight:700 / Noto Sans JP）。 */
-  var FONT_SPECS = ['700 2.5rem "Noto Sans JP"'];
+     一致するファミリ／ウェイトを書くこと（font-weight:700 / --font-seed の先頭 = LINE Seed JP）。
+     2026-12-03: 見出しが LINE Seed JP に変わった（2026-08-20）後も Noto Sans JP を
+     待っていたため、見出しの実フォント（LINESeedJP_Bd.woff2）を待たずにスライドが始まり、
+     遅い回線では移動中に書体が差し替わっていた。実フォントに合わせた。 */
+  var FONT_SPECS = ['700 2.5rem "LINE Seed JP"'];
   var FONT_TEXT = 'いい暮らしは、道具から。';
 
   /* 速度連動スラント（イタリック的な傾き）
