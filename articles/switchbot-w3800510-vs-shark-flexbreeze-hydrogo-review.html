@@ -255,6 +255,7 @@
   </style>
   <link rel="icon" href="/techsnap-blog/images/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/techsnap-blog/images/icon.svg">
+  <link rel="stylesheet" href="../css/article-v2.css">
 </head>
 <body>
 
@@ -281,7 +282,7 @@
 
   <main>
     <div class="container">
-      <div class="article-wrap has-sidebar">
+      <div class="article-wrap has-sidebar pv-wrap" data-layout="v2">
 
         <article>
           <div class="breadcrumb">
@@ -303,239 +304,248 @@
             <figure><img src="../images/switchbot-w3800510.jpg" alt="SwitchBot スマートサーキュレーター W3800510"></figure>
           </div>
 
+          <nav class="pv-tabs" aria-label="この記事の目次">
+            <a href="#sec-1">スペック比較</a>
+            <a href="#sec-2">「涼しさを持ち出す」か「循環に振り切る」か</a>
+            <a href="#sec-3">Shark FlexBreeze HydroGo（FA052JWHNC）</a>
+            <a href="#sec-4">SwitchBot スマートサーキュレーター W3800510</a>
+            <a href="#sec-5">結論：どちらを選ぶか</a>
+            <a href="#pv-summary">スコア・関連記事</a>
+          </nav>
           <div class="article-body">
+            <section class="pv-panel pv-lead">
+              <p>コンセントがなくても使えるコードレスの送風家電が増えている。中でも毛色が違うのが、屋外でのミスト冷却まで守備範囲に入れたShark FlexBreeze HydroGo（FA052JWHNC）と、室内の空気循環に振り切ったSwitchBot スマートサーキュレーター（W3800510）だ。どちらもバッテリー駆動でコードを気にせず使えるが、狙っている使い方がまったく異なる。今回はShark FlexBreeze HydroGo（Amazon参考価格17,820円）とSwitchBot W3800510（Amazon参考価格13,980円）を比較し、ミスト機能・防水性能・静音性・アプリ連携の違いから、どちらを選ぶべきかを整理した。</p>
 
-            <p>コンセントがなくても使えるコードレスの送風家電が増えている。中でも毛色が違うのが、屋外でのミスト冷却まで守備範囲に入れたShark FlexBreeze HydroGo（FA052JWHNC）と、室内の空気循環に振り切ったSwitchBot スマートサーキュレーター（W3800510）だ。どちらもバッテリー駆動でコードを気にせず使えるが、狙っている使い方がまったく異なる。今回はShark FlexBreeze HydroGo（Amazon参考価格17,820円）とSwitchBot W3800510（Amazon参考価格13,980円）を比較し、ミスト機能・防水性能・静音性・アプリ連携の違いから、どちらを選ぶべきかを整理した。</p>
-
-            <div class="verdict-box">
-              <p class="verdict-label">この記事の結論</p>
-              <ul class="verdict-list">
-                <li>
-                  <span class="v-for">ベランダ・キャンプなど屋外でミストの涼しさも取り入れたい人</span>
-                  <span class="v-name"><a href="#shark">Shark FlexBreeze HydroGo</a><span class="v-best">BEST</span>
-                    <span class="v-spec">ドライミスト搭載・IPX5防水・最大20m送風 — Amazon 17,820円</span>
-                  </span>
-                </li>
-                <li>
-                  <span class="v-for">室内でとにかく静かに、きめ細かく空気を循環させたい人</span>
-                  <span class="v-name"><a href="#switchbot">SwitchBot W3800510</a>
-                    <span class="v-spec">最小運転音28dB・風量100段階・アプリ制御・95°自動首振り — Amazon 13,980円</span>
-                  </span>
-                </li>
-              </ul>
-            </div>
-
-            <h2>スペック比較</h2>
-
-            <div class="compare-grid">
-              <div class="compare-card pick">
-                <p class="role">迷ったらこれ</p>
-                <img src="../images/shark-flexbreeze-hydrogo-fa052.jpg" alt="Shark FlexBreeze HydroGo FA052JWHNC">
-                <p class="name">Shark FlexBreeze HydroGo</p>
-                <p class="price">Amazon 17,820円（19,800円→17,820円）</p>
-                <ul class="mini-specs">
-                  <li>ドライミスト搭載・1回給水で最大1時間</li>
-                  <li>IPX5防水・UV耐性で屋外対応</li>
-                  <li>最大20m先まで届くパワフル送風</li>
+              <div class="verdict-box">
+                <p class="verdict-label">この記事の結論</p>
+                <ul class="verdict-list">
+                  <li>
+                    <span class="v-for">ベランダ・キャンプなど屋外でミストの涼しさも取り入れたい人</span>
+                    <span class="v-name"><a href="#shark">Shark FlexBreeze HydroGo</a><span class="v-best">BEST</span>
+                      <span class="v-spec">ドライミスト搭載・IPX5防水・最大20m送風 — Amazon 17,820円</span>
+                    </span>
+                  </li>
+                  <li>
+                    <span class="v-for">室内でとにかく静かに、きめ細かく空気を循環させたい人</span>
+                    <span class="v-name"><a href="#switchbot">SwitchBot W3800510</a>
+                      <span class="v-spec">最小運転音28dB・風量100段階・アプリ制御・95°自動首振り — Amazon 13,980円</span>
+                    </span>
+                  </li>
                 </ul>
-                <a href="#shark" class="jump">詳細へ ↓</a>
               </div>
-              <div class="compare-card">
-                <p class="role">室内・静音重視</p>
-                <img src="../images/switchbot-w3800510.jpg" alt="SwitchBot スマートサーキュレーター W3800510">
-                <p class="name">SwitchBot W3800510</p>
-                <p class="price">Amazon 13,980円 / 楽天 8,980円</p>
-                <ul class="mini-specs">
-                  <li>最小運転音28dB（SilenTech搭載）</li>
-                  <li>風量100段階・アプリで細かく調整</li>
-                  <li>95°自動首振り・DCモーター19W</li>
-                </ul>
-                <a href="#switchbot" class="jump">詳細へ ↓</a>
+            </section>
+            <section class="pv-panel" id="sec-1">
+              <h2>スペック比較</h2>
+              <div class="compare-grid">
+                <div class="compare-card pick">
+                  <p class="role">迷ったらこれ</p>
+                  <img src="../images/shark-flexbreeze-hydrogo-fa052.jpg" alt="Shark FlexBreeze HydroGo FA052JWHNC">
+                  <p class="name">Shark FlexBreeze HydroGo</p>
+                  <p class="price">Amazon 17,820円（19,800円→17,820円）</p>
+                  <ul class="mini-specs">
+                    <li>ドライミスト搭載・1回給水で最大1時間</li>
+                    <li>IPX5防水・UV耐性で屋外対応</li>
+                    <li>最大20m先まで届くパワフル送風</li>
+                  </ul>
+                  <a href="#shark" class="jump">詳細へ ↓</a>
+                </div>
+                <div class="compare-card">
+                  <p class="role">室内・静音重視</p>
+                  <img src="../images/switchbot-w3800510.jpg" alt="SwitchBot スマートサーキュレーター W3800510">
+                  <p class="name">SwitchBot W3800510</p>
+                  <p class="price">Amazon 13,980円 / 楽天 8,980円</p>
+                  <ul class="mini-specs">
+                    <li>最小運転音28dB（SilenTech搭載）</li>
+                    <li>風量100段階・アプリで細かく調整</li>
+                    <li>95°自動首振り・DCモーター19W</li>
+                  </ul>
+                  <a href="#switchbot" class="jump">詳細へ ↓</a>
+                </div>
               </div>
-            </div>
 
-            <div class="compare-table-wrap">
-              <table class="compare-table">
-                <thead>
-                  <tr>
-                    <th>項目</th>
-                    <th>Shark FlexBreeze HydroGo<span class="th-best">BEST</span></th>
-                    <th>SwitchBot W3800510</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th>参考価格</th>
-                    <td class="is-compact" data-label="Shark FlexBreeze HydroGo">Amazon 17,820円（19,800円→17,820円）</td>
-                    <td class="is-compact" data-label="SwitchBot W3800510"><span class="best">Amazon 13,980円 / 楽天 8,980円</span></td>
-                  </tr>
-                  <tr>
-                    <th>本体サイズ</th>
-                    <td data-label="Shark FlexBreeze HydroGo"><span class="best">291×212×220mm</span></td>
-                    <td data-label="SwitchBot W3800510">382.0×334.0×173.0mm</td>
-                  </tr>
-                  <tr>
-                    <th>質量</th>
-                    <td class="is-compact" data-label="Shark FlexBreeze HydroGo"><span class="best">約2.0kg</span></td>
-                    <td class="is-compact" data-label="SwitchBot W3800510">約3.28kg</td>
-                  </tr>
-                  <tr>
-                    <th>風量調整</th>
-                    <td data-label="Shark FlexBreeze HydroGo">6段階</td>
-                    <td data-label="SwitchBot W3800510"><span class="best">100段階（アプリで細かく調整）</span></td>
-                  </tr>
-                  <tr>
-                    <th>静音性</th>
-                    <td data-label="Shark FlexBreeze HydroGo">BLDCモーター搭載・静音設計（dB値は公式非公表）</td>
-                    <td data-label="SwitchBot W3800510"><span class="best">最小運転音28dB（SilenTech技術）</span></td>
-                  </tr>
-                  <tr>
-                    <th>首振り・送風範囲</th>
-                    <td data-label="Shark FlexBreeze HydroGo"><span class="best">最大20m先まで届くパワフル送風（ブーストモード時）</span></td>
-                    <td data-label="SwitchBot W3800510">角度95°・自動首振り対応</td>
-                  </tr>
-                  <tr>
-                    <th>バッテリー</th>
-                    <td data-label="Shark FlexBreeze HydroGo"><span class="best">風量1で最大12時間・風量3で3.5時間・風量5で1.5時間（充電約3時間）</span></td>
-                    <td data-label="SwitchBot W3800510">7.4V・3600mAh（リチウムイオン電池）</td>
-                  </tr>
-                  <tr>
-                    <th>ミスト機能</th>
-                    <td data-label="Shark FlexBreeze HydroGo"><span class="best">ドライミスト搭載。断続モード最大1時間・連続モード30分</span></td>
-                    <td data-label="SwitchBot W3800510">—</td>
-                  </tr>
-                  <tr>
-                    <th>防水・耐候性</th>
-                    <td data-label="Shark FlexBreeze HydroGo"><span class="best">IPX5相当・UL746C準拠のUV耐性素材</span></td>
-                    <td data-label="SwitchBot W3800510">屋内向け設計（防水性能記載なし）</td>
-                  </tr>
-                  <tr>
-                    <th>スマート連携</th>
-                    <td data-label="Shark FlexBreeze HydroGo">—（本体操作のみ）</td>
-                    <td data-label="SwitchBot W3800510"><span class="best">専用アプリでの遠隔操作・風量調整に対応</span></td>
-                  </tr>
-                  <tr>
-                    <th>消費電力</th>
-                    <td class="is-compact" data-label="Shark FlexBreeze HydroGo">—</td>
-                    <td class="is-compact" data-label="SwitchBot W3800510">19W</td>
-                  </tr>
-                  <tr>
-                    <th>総合スコア</th>
-                    <td class="is-compact" data-label="Shark FlexBreeze HydroGo"><span class="best">8.8 / 10</span></td>
-                    <td class="is-compact" data-label="SwitchBot W3800510">8.5 / 10</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p class="table-note">太字＝各項目で仕様がより優れる、または優位な項目。「—」＝執筆時点で公式情報を確認できなかった項目、または非搭載の機能。価格は執筆時点の参考価格で、変動する場合があるため購入前に必ず最新価格を確認してほしい。</p>
+              <div class="compare-table-wrap">
+                <table class="compare-table">
+                  <thead>
+                    <tr>
+                      <th>項目</th>
+                      <th>Shark FlexBreeze HydroGo<span class="th-best">BEST</span></th>
+                      <th>SwitchBot W3800510</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th>参考価格</th>
+                      <td class="is-compact" data-label="Shark FlexBreeze HydroGo">Amazon 17,820円（19,800円→17,820円）</td>
+                      <td class="is-compact" data-label="SwitchBot W3800510"><span class="best">Amazon 13,980円 / 楽天 8,980円</span></td>
+                    </tr>
+                    <tr>
+                      <th>本体サイズ</th>
+                      <td data-label="Shark FlexBreeze HydroGo"><span class="best">291×212×220mm</span></td>
+                      <td data-label="SwitchBot W3800510">382.0×334.0×173.0mm</td>
+                    </tr>
+                    <tr>
+                      <th>質量</th>
+                      <td class="is-compact" data-label="Shark FlexBreeze HydroGo"><span class="best">約2.0kg</span></td>
+                      <td class="is-compact" data-label="SwitchBot W3800510">約3.28kg</td>
+                    </tr>
+                    <tr>
+                      <th>風量調整</th>
+                      <td data-label="Shark FlexBreeze HydroGo">6段階</td>
+                      <td data-label="SwitchBot W3800510"><span class="best">100段階（アプリで細かく調整）</span></td>
+                    </tr>
+                    <tr>
+                      <th>静音性</th>
+                      <td data-label="Shark FlexBreeze HydroGo">BLDCモーター搭載・静音設計（dB値は公式非公表）</td>
+                      <td data-label="SwitchBot W3800510"><span class="best">最小運転音28dB（SilenTech技術）</span></td>
+                    </tr>
+                    <tr>
+                      <th>首振り・送風範囲</th>
+                      <td data-label="Shark FlexBreeze HydroGo"><span class="best">最大20m先まで届くパワフル送風（ブーストモード時）</span></td>
+                      <td data-label="SwitchBot W3800510">角度95°・自動首振り対応</td>
+                    </tr>
+                    <tr>
+                      <th>バッテリー</th>
+                      <td data-label="Shark FlexBreeze HydroGo"><span class="best">風量1で最大12時間・風量3で3.5時間・風量5で1.5時間（充電約3時間）</span></td>
+                      <td data-label="SwitchBot W3800510">7.4V・3600mAh（リチウムイオン電池）</td>
+                    </tr>
+                    <tr>
+                      <th>ミスト機能</th>
+                      <td data-label="Shark FlexBreeze HydroGo"><span class="best">ドライミスト搭載。断続モード最大1時間・連続モード30分</span></td>
+                      <td data-label="SwitchBot W3800510">—</td>
+                    </tr>
+                    <tr>
+                      <th>防水・耐候性</th>
+                      <td data-label="Shark FlexBreeze HydroGo"><span class="best">IPX5相当・UL746C準拠のUV耐性素材</span></td>
+                      <td data-label="SwitchBot W3800510">屋内向け設計（防水性能記載なし）</td>
+                    </tr>
+                    <tr>
+                      <th>スマート連携</th>
+                      <td data-label="Shark FlexBreeze HydroGo">—（本体操作のみ）</td>
+                      <td data-label="SwitchBot W3800510"><span class="best">専用アプリでの遠隔操作・風量調整に対応</span></td>
+                    </tr>
+                    <tr>
+                      <th>消費電力</th>
+                      <td class="is-compact" data-label="Shark FlexBreeze HydroGo">—</td>
+                      <td class="is-compact" data-label="SwitchBot W3800510">19W</td>
+                    </tr>
+                    <tr>
+                      <th>総合スコア</th>
+                      <td class="is-compact" data-label="Shark FlexBreeze HydroGo"><span class="best">8.8 / 10</span></td>
+                      <td class="is-compact" data-label="SwitchBot W3800510">8.5 / 10</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="table-note">太字＝各項目で仕様がより優れる、または優位な項目。「—」＝執筆時点で公式情報を確認できなかった項目、または非搭載の機能。価格は執筆時点の参考価格で、変動する場合があるため購入前に必ず最新価格を確認してほしい。</p>
+            </section>
+            <section class="pv-panel" id="sec-2">
+              <h2>「涼しさを持ち出す」か「循環に振り切る」か</h2>
+              <p>Shark FlexBreeze HydroGoは、循環というより「持ち出して涼む」ための道具だ。ドライミスト機能とIPX5相当の防水性能を備え、ベランダ・キャンプ・庭仕事といった屋外シーンでの利用を前提に設計されている。最大20m先まで届く送風は、部屋の隅々というより「広い空間や屋外の一定方向」を涼しくする発想に近い。</p>
+              <p>一方のSwitchBot W3800510は、あくまで室内の空気を効率よく循環させるための家電だ。100段階の風量調整と95°の自動首振り、そして最小運転音28dBという静音性で、エアコンと併用しながら部屋の温度ムラをなくす用途に振り切っている。スマートフォンアプリから風量や首振りを操作できるため、ベッドに入ってから調整することもできる。</p>
+              <p>どちらも「コンセント不要」という共通項はあるが、Sharkは屋外でも使える冷却ツール、SwitchBotは室内の空気環境を整える循環機という、根本的に異なる目的の製品だと考えた方がいい。</p>
 
-            <h2>「涼しさを持ち出す」か「循環に振り切る」か</h2>
-            <p>Shark FlexBreeze HydroGoは、循環というより「持ち出して涼む」ための道具だ。ドライミスト機能とIPX5相当の防水性能を備え、ベランダ・キャンプ・庭仕事といった屋外シーンでの利用を前提に設計されている。最大20m先まで届く送風は、部屋の隅々というより「広い空間や屋外の一定方向」を涼しくする発想に近い。</p>
-            <p>一方のSwitchBot W3800510は、あくまで室内の空気を効率よく循環させるための家電だ。100段階の風量調整と95°の自動首振り、そして最小運転音28dBという静音性で、エアコンと併用しながら部屋の温度ムラをなくす用途に振り切っている。スマートフォンアプリから風量や首振りを操作できるため、ベッドに入ってから調整することもできる。</p>
-            <p>どちらも「コンセント不要」という共通項はあるが、Sharkは屋外でも使える冷却ツール、SwitchBotは室内の空気環境を整える循環機という、根本的に異なる目的の製品だと考えた方がいい。</p>
+              <h3>1. ミストの有無が使えるシーンを分ける</h3>
+              <p>Sharkの最大の武器はドライミスト機能だ。170mlのタンクに給水すれば、断続モードで最大1時間、体感温度を下げながら使える。気温30℃・風量3の条件で最大2℃の温度低下を確認した公式データもある。SwitchBotにはミスト機能自体が搭載されていないため、「多少の水気を許容してでも涼しさを取りたい屋外利用」と「濡れずに涼みたい室内利用」で棲み分けが明確だ。</p>
 
-            <h3>1. ミストの有無が使えるシーンを分ける</h3>
-            <p>Sharkの最大の武器はドライミスト機能だ。170mlのタンクに給水すれば、断続モードで最大1時間、体感温度を下げながら使える。気温30℃・風量3の条件で最大2℃の温度低下を確認した公式データもある。SwitchBotにはミスト機能自体が搭載されていないため、「多少の水気を許容してでも涼しさを取りたい屋外利用」と「濡れずに涼みたい室内利用」で棲み分けが明確だ。</p>
+              <h3>2. バッテリー稼働時間と携帯性</h3>
+              <p>連続稼働時間ではSharkが優位で、風量1なら最大12時間動かせる。重量も約2.0kgとSwitchBotの約3.28kgより軽く、持ち運びを前提にした設計であることがわかる。SwitchBotは据え置きでの利用を想定したサイズ・重量で、部屋の中で場所を固定して使うスタイルに向いている。</p>
 
-            <h3>2. バッテリー稼働時間と携帯性</h3>
-            <p>連続稼働時間ではSharkが優位で、風量1なら最大12時間動かせる。重量も約2.0kgとSwitchBotの約3.28kgより軽く、持ち運びを前提にした設計であることがわかる。SwitchBotは据え置きでの利用を想定したサイズ・重量で、部屋の中で場所を固定して使うスタイルに向いている。</p>
+              <h3>3. 静音性とアプリ操作の有無</h3>
+              <p>SwitchBot W3800510は最小運転音28dBという数値を公式に公表しており、就寝時や在宅ワーク中でも気になりにくい。加えてアプリからの遠隔操作に対応するため、リモコンを探す手間や本体まで歩く手間がない。Sharkは本体操作のみで、静音性についても具体的なdB値は公式サイトで確認できなかった。</p>
+            </section>
+            <section class="pv-panel" id="sec-3">
+              <h2 id="shark"><span class="h2-no">01</span>Shark FlexBreeze HydroGo（FA052JWHNC）｜ミストと防水で屋外まで持ち出せる</h2>
+              <p class="fit-line">→ <strong>ベランダ・キャンプなど屋外でミストの涼しさも取り入れたい人</strong>に。</p>
 
-            <h3>3. 静音性とアプリ操作の有無</h3>
-            <p>SwitchBot W3800510は最小運転音28dBという数値を公式に公表しており、就寝時や在宅ワーク中でも気になりにくい。加えてアプリからの遠隔操作に対応するため、リモコンを探す手間や本体まで歩く手間がない。Sharkは本体操作のみで、静音性についても具体的なdB値は公式サイトで確認できなかった。</p>
+              <p>FlexBreeze HydroGoは、コードレス駆動にドライミスト機能とIPX5相当の防水性能を組み合わせた一台。170mlのタンクに給水すれば断続ミストモードで最大1時間、送風だけなら風量1で最大12時間動かせる。UL746C準拠のUV耐性素材を使用しており、直射日光の当たる屋外での使用も想定されている。約2.0kgと軽量で、持ち手を使ってベランダや庭先へ気軽に移動できるのも強みだ。</p>
 
-            <h2 id="shark"><span class="h2-no">01</span>Shark FlexBreeze HydroGo（FA052JWHNC）｜ミストと防水で屋外まで持ち出せる</h2>
+              <div class="pros-cons">
+                <div class="pc-box pros">
+                  <p class="pc-title">良かった点</p>
+                  <ul>
+                    <li><strong>ドライミスト機能で体感温度を下げられる。</strong><br>気温30℃・風量3の条件で最大2℃の低下を確認した公式データがある。</li>
+                    <li><strong>IPX5相当の防水とUV耐性素材。</strong><br>ベランダや庭先など、屋外での常用を前提にした設計になっている。</li>
+                    <li><strong>約2.0kgと軽量で、風量1なら最大12時間駆動。</strong><br>持ち運びと連続稼働時間の両方を確保している。</li>
+                  </ul>
+                </div>
+                <div class="pc-box cons">
+                  <p class="pc-title">気になった点</p>
+                  <ul>
+                    <li><strong>風量は6段階で、SwitchBotの100段階に比べると調整の粒度が粗い。</strong><br>細かい微調整をしたい人には物足りなく感じる場面がある。</li>
+                    <li><strong>アプリ連携や遠隔操作には対応していない。</strong><br>すべて本体操作になるため、スマート家電としての利便性はSwitchBotに劣る。</li>
+                    <li><strong>静音性の具体的なdB値が公式サイトに記載されていない。</strong><br>就寝時の使用感を数値で比較したい人は確認が必要。</li>
+                  </ul>
+                </div>
+              </div>
 
-            <p class="fit-line">→ <strong>ベランダ・キャンプなど屋外でミストの涼しさも取り入れたい人</strong>に。</p>
+              <p class="product-cta">
+                <a href="https://www.amazon.co.jp/dp/B0FQJJKW7M/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product primary">Shark FlexBreeze HydroGoをAmazonで見る</a>
+                <a href="https://hb.afl.rakuten.co.jp/ichiba/0dd2ba84.c76c4bb9.0dd2ba85.a3a81be4/?pc=https%3A%2F%2Fproduct.rakuten.co.jp%2Fproduct%2F-%2F119fd1b43a4c9b80b33b313dd4e80403%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjEsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" class="btn-product rakuten">楽天市場で最新価格を見る</a>
+              </p>
+            </section>
+            <section class="pv-panel" id="sec-4">
+              <h2 id="switchbot"><span class="h2-no">02</span>SwitchBot スマートサーキュレーター W3800510｜静音とアプリ制御で室内を整える</h2>
+              <p class="fit-line">→ <strong>室内でとにかく静かに、きめ細かく空気を循環させたい人</strong>に。</p>
 
-            <p>FlexBreeze HydroGoは、コードレス駆動にドライミスト機能とIPX5相当の防水性能を組み合わせた一台。170mlのタンクに給水すれば断続ミストモードで最大1時間、送風だけなら風量1で最大12時間動かせる。UL746C準拠のUV耐性素材を使用しており、直射日光の当たる屋外での使用も想定されている。約2.0kgと軽量で、持ち手を使ってベランダや庭先へ気軽に移動できるのも強みだ。</p>
+              <p>W3800510の核心は「静音性」と「アプリでの精密な制御」にある。最小運転音28dBを実現するSilenTech技術に加え、風量は100段階で調整可能。エアコンの冷気を部屋全体に行き渡らせたい、就寝中も気にならない音量で回し続けたい、といった要望に応える設計だ。95°の自動首振りにも対応し、専用アプリから風量・首振りの操作ができるため、離れた場所からでも快適な状態に調整できる。</p>
 
-            <div class="pros-cons">
-              <div class="pc-box pros">
-                <p class="pc-title">良かった点</p>
+              <div class="pros-cons">
+                <div class="pc-box pros">
+                  <p class="pc-title">良かった点</p>
+                  <ul>
+                    <li><strong>最小運転音28dBという静音性。</strong><br>就寝時や在宅ワーク中でも気にならない音量で連続運転できる。</li>
+                    <li><strong>風量100段階＋アプリ制御。</strong><br>細かい調整がスマホから可能で、本体まで歩く手間がない。</li>
+                    <li><strong>95°の自動首振りで部屋全体に風を届けやすい。</strong><br>据え置きでエアコンとの併用循環機として使いやすい。</li>
+                  </ul>
+                </div>
+                <div class="pc-box cons">
+                  <p class="pc-title">気になった点</p>
+                  <ul>
+                    <li><strong>ミスト機能は非搭載。</strong><br>体感温度を下げる用途には向かず、あくまで空気循環に特化している。</li>
+                    <li><strong>重量は約3.28kgとやや重め。</strong><br>頻繁に持ち運ぶ用途には不向きで、据え置き利用が前提になる。</li>
+                    <li><strong>防水性能の記載がなく、屋外での使用は想定されていない。</strong><br>ベランダ等での利用はSharkの方が安心感がある。</li>
+                  </ul>
+                </div>
+              </div>
+
+              <p class="product-cta">
+                <a href="https://www.amazon.co.jp/dp/B0C9TKSP8V/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product primary">SwitchBot W3800510をAmazonで見る</a>
+                <a href="https://hb.afl.rakuten.co.jp/ichiba/0dd2ba84.c76c4bb9.0dd2ba85.a3a81be4/?pc=https%3A%2F%2Fproduct.rakuten.co.jp%2Fproduct%2F-%2Ff21809b1694fa34c729b6db08ef6f515%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjEsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" class="btn-product rakuten">楽天市場で最新価格を見る</a>
+              </p>
+            </section>
+            <section class="pv-panel" id="sec-5">
+              <h2>結論：どちらを選ぶか</h2>
+              <p>「ベランダやキャンプなど、屋外でも涼しさを持ち出したい」なら、Shark FlexBreeze HydroGoが答えになる。ドライミストとIPX5相当の防水性能、約2.0kgの軽さと最大12時間駆動を兼ね備え、屋外という選択肢を持てること自体に価値がある。</p>
+              <p>一方、「エアコンの効きにムラがある部屋を、静かに、細かく調整しながら循環させたい」という人には、最小運転音28dBとアプリでの100段階制御を備えたSwitchBot W3800510が向いている。ミストや防水では譲るが、据え置きで長く使う室内循環機としての完成度は高い。両者は競合というより、置き場所と使い方で棲み分ける道具だと考えて選ぶのがいい。</p>
+
+              <div class="amazon-btn-wrap">
+                <a href="https://www.amazon.co.jp/dp/B0FQJJKW7M/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="amazon-btn">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13.12 2.06C9.07 1.65 5.36 3.69 3.35 6.98 1.18 10.54 1.62 15.07 4.22 18.1l.82-.63C3.02 15.04 2.61 11.1 4.55 7.9c1.83-3.06 5.19-4.86 8.8-4.48 3.25.34 6.04 2.36 7.45 5.28.13.27.25.55.36.83.11.29.2.58.28.88.07.29.12.59.16.88.03.29.05.59.05.88 0 .3-.02.6-.06.9-.04.31-.09.61-.16.91-.07.3-.16.59-.27.88-.11.29-.23.57-.36.84-1.42 2.9-4.21 4.88-7.46 5.19-.63.06-1.27.06-1.9 0-1.22-.13-2.39-.48-3.46-1.03-.3-.16-.59-.33-.87-.52-.06-.04-.12-.09-.18-.13l-.64.83c.06.05.13.09.19.14.29.21.59.4.9.57 1.15.6 2.41.98 3.72 1.12.72.08 1.44.08 2.16 0 3.63-.38 6.78-2.61 8.35-5.87.14-.3.28-.6.39-.91.12-.31.21-.63.29-.95.08-.32.14-.65.18-1.01.04-.33.06-.67.06-1.01 0-.34-.02-.68-.06-1.01-.04-.33-.1-.66-.18-.98-.08-.32-.18-.64-.3-.95-.12-.31-.25-.62-.4-.92-1.58-3.24-4.72-5.45-8.35-5.82zm3.91 13.54c-2.08 1.27-4.72 1.59-7.35.69l-.32 1c2.91 1 5.84.65 8.15-.77l-.48-.92zm1.26-1.39c-.14-.19-.36-.28-.59-.22-2.47.74-5.34.93-7.97.2l-.27 1.01c2.84.79 5.89.59 8.54-.2.34-.1.44-.58.29-.79z"/></svg>
+                  Shark FlexBreeze HydroGoを見る
+                </a>
+              </div>
+
+              <div class="final-cta">
+                <p class="final-cta-label">今回比較した2製品の購入リンク</p>
                 <ul>
-                  <li><strong>ドライミスト機能で体感温度を下げられる。</strong><br>気温30℃・風量3の条件で最大2℃の低下を確認した公式データがある。</li>
-                  <li><strong>IPX5相当の防水とUV耐性素材。</strong><br>ベランダや庭先など、屋外での常用を前提にした設計になっている。</li>
-                  <li><strong>約2.0kgと軽量で、風量1なら最大12時間駆動。</strong><br>持ち運びと連続稼働時間の両方を確保している。</li>
+                  <li>
+                    <span class="fc-name">Shark FlexBreeze HydroGo<small>ミスト機能・IPX5防水 — Amazon 17,820円</small></span>
+                    <a href="https://www.amazon.co.jp/dp/B0FQJJKW7M/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product primary">Amazonで見る</a>
+                    <a href="https://hb.afl.rakuten.co.jp/ichiba/0dd2ba84.c76c4bb9.0dd2ba85.a3a81be4/?pc=https%3A%2F%2Fproduct.rakuten.co.jp%2Fproduct%2F-%2F119fd1b43a4c9b80b33b313dd4e80403%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjEsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" class="btn-product rakuten">楽天市場で見る</a>
+                  </li>
+                  <li>
+                    <span class="fc-name">SwitchBot W3800510<small>最小運転音28dB・アプリ制御 — Amazon 13,980円</small></span>
+                    <a href="https://www.amazon.co.jp/dp/B0C9TKSP8V/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product primary">Amazonで見る</a>
+                    <a href="https://hb.afl.rakuten.co.jp/ichiba/0dd2ba84.c76c4bb9.0dd2ba85.a3a81be4/?pc=https%3A%2F%2Fproduct.rakuten.co.jp%2Fproduct%2F-%2Ff21809b1694fa34c729b6db08ef6f515%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjEsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" class="btn-product rakuten">楽天市場で見る</a>
+                  </li>
                 </ul>
               </div>
-              <div class="pc-box cons">
-                <p class="pc-title">気になった点</p>
-                <ul>
-                  <li><strong>風量は6段階で、SwitchBotの100段階に比べると調整の粒度が粗い。</strong><br>細かい微調整をしたい人には物足りなく感じる場面がある。</li>
-                  <li><strong>アプリ連携や遠隔操作には対応していない。</strong><br>すべて本体操作になるため、スマート家電としての利便性はSwitchBotに劣る。</li>
-                  <li><strong>静音性の具体的なdB値が公式サイトに記載されていない。</strong><br>就寝時の使用感を数値で比較したい人は確認が必要。</li>
-                </ul>
-              </div>
-            </div>
-
-            <p class="product-cta">
-              <a href="https://www.amazon.co.jp/dp/B0FQJJKW7M/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product primary">Shark FlexBreeze HydroGoをAmazonで見る</a>
-              <a href="https://hb.afl.rakuten.co.jp/ichiba/0dd2ba84.c76c4bb9.0dd2ba85.a3a81be4/?pc=https%3A%2F%2Fproduct.rakuten.co.jp%2Fproduct%2F-%2F119fd1b43a4c9b80b33b313dd4e80403%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjEsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" class="btn-product rakuten">楽天市場で最新価格を見る</a>
-            </p>
-
-            <h2 id="switchbot"><span class="h2-no">02</span>SwitchBot スマートサーキュレーター W3800510｜静音とアプリ制御で室内を整える</h2>
-
-            <p class="fit-line">→ <strong>室内でとにかく静かに、きめ細かく空気を循環させたい人</strong>に。</p>
-
-            <p>W3800510の核心は「静音性」と「アプリでの精密な制御」にある。最小運転音28dBを実現するSilenTech技術に加え、風量は100段階で調整可能。エアコンの冷気を部屋全体に行き渡らせたい、就寝中も気にならない音量で回し続けたい、といった要望に応える設計だ。95°の自動首振りにも対応し、専用アプリから風量・首振りの操作ができるため、離れた場所からでも快適な状態に調整できる。</p>
-
-            <div class="pros-cons">
-              <div class="pc-box pros">
-                <p class="pc-title">良かった点</p>
-                <ul>
-                  <li><strong>最小運転音28dBという静音性。</strong><br>就寝時や在宅ワーク中でも気にならない音量で連続運転できる。</li>
-                  <li><strong>風量100段階＋アプリ制御。</strong><br>細かい調整がスマホから可能で、本体まで歩く手間がない。</li>
-                  <li><strong>95°の自動首振りで部屋全体に風を届けやすい。</strong><br>据え置きでエアコンとの併用循環機として使いやすい。</li>
-                </ul>
-              </div>
-              <div class="pc-box cons">
-                <p class="pc-title">気になった点</p>
-                <ul>
-                  <li><strong>ミスト機能は非搭載。</strong><br>体感温度を下げる用途には向かず、あくまで空気循環に特化している。</li>
-                  <li><strong>重量は約3.28kgとやや重め。</strong><br>頻繁に持ち運ぶ用途には不向きで、据え置き利用が前提になる。</li>
-                  <li><strong>防水性能の記載がなく、屋外での使用は想定されていない。</strong><br>ベランダ等での利用はSharkの方が安心感がある。</li>
-                </ul>
-              </div>
-            </div>
-
-            <p class="product-cta">
-              <a href="https://www.amazon.co.jp/dp/B0C9TKSP8V/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product primary">SwitchBot W3800510をAmazonで見る</a>
-              <a href="https://hb.afl.rakuten.co.jp/ichiba/0dd2ba84.c76c4bb9.0dd2ba85.a3a81be4/?pc=https%3A%2F%2Fproduct.rakuten.co.jp%2Fproduct%2F-%2Ff21809b1694fa34c729b6db08ef6f515%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjEsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" class="btn-product rakuten">楽天市場で最新価格を見る</a>
-            </p>
-
-            <h2>結論：どちらを選ぶか</h2>
-
-            <p>「ベランダやキャンプなど、屋外でも涼しさを持ち出したい」なら、Shark FlexBreeze HydroGoが答えになる。ドライミストとIPX5相当の防水性能、約2.0kgの軽さと最大12時間駆動を兼ね備え、屋外という選択肢を持てること自体に価値がある。</p>
-            <p>一方、「エアコンの効きにムラがある部屋を、静かに、細かく調整しながら循環させたい」という人には、最小運転音28dBとアプリでの100段階制御を備えたSwitchBot W3800510が向いている。ミストや防水では譲るが、据え置きで長く使う室内循環機としての完成度は高い。両者は競合というより、置き場所と使い方で棲み分ける道具だと考えて選ぶのがいい。</p>
-
-            <div class="amazon-btn-wrap">
-              <a href="https://www.amazon.co.jp/dp/B0FQJJKW7M/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="amazon-btn">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13.12 2.06C9.07 1.65 5.36 3.69 3.35 6.98 1.18 10.54 1.62 15.07 4.22 18.1l.82-.63C3.02 15.04 2.61 11.1 4.55 7.9c1.83-3.06 5.19-4.86 8.8-4.48 3.25.34 6.04 2.36 7.45 5.28.13.27.25.55.36.83.11.29.2.58.28.88.07.29.12.59.16.88.03.29.05.59.05.88 0 .3-.02.6-.06.9-.04.31-.09.61-.16.91-.07.3-.16.59-.27.88-.11.29-.23.57-.36.84-1.42 2.9-4.21 4.88-7.46 5.19-.63.06-1.27.06-1.9 0-1.22-.13-2.39-.48-3.46-1.03-.3-.16-.59-.33-.87-.52-.06-.04-.12-.09-.18-.13l-.64.83c.06.05.13.09.19.14.29.21.59.4.9.57 1.15.6 2.41.98 3.72 1.12.72.08 1.44.08 2.16 0 3.63-.38 6.78-2.61 8.35-5.87.14-.3.28-.6.39-.91.12-.31.21-.63.29-.95.08-.32.14-.65.18-1.01.04-.33.06-.67.06-1.01 0-.34-.02-.68-.06-1.01-.04-.33-.1-.66-.18-.98-.08-.32-.18-.64-.3-.95-.12-.31-.25-.62-.4-.92-1.58-3.24-4.72-5.45-8.35-5.82zm3.91 13.54c-2.08 1.27-4.72 1.59-7.35.69l-.32 1c2.91 1 5.84.65 8.15-.77l-.48-.92zm1.26-1.39c-.14-.19-.36-.28-.59-.22-2.47.74-5.34.93-7.97.2l-.27 1.01c2.84.79 5.89.59 8.54-.2.34-.1.44-.58.29-.79z"/></svg>
-                Shark FlexBreeze HydroGoを見る
-              </a>
-            </div>
-
-            <div class="final-cta">
-              <p class="final-cta-label">今回比較した2製品の購入リンク</p>
-              <ul>
-                <li>
-                  <span class="fc-name">Shark FlexBreeze HydroGo<small>ミスト機能・IPX5防水 — Amazon 17,820円</small></span>
-                  <a href="https://www.amazon.co.jp/dp/B0FQJJKW7M/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product primary">Amazonで見る</a>
-                  <a href="https://hb.afl.rakuten.co.jp/ichiba/0dd2ba84.c76c4bb9.0dd2ba85.a3a81be4/?pc=https%3A%2F%2Fproduct.rakuten.co.jp%2Fproduct%2F-%2F119fd1b43a4c9b80b33b313dd4e80403%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjEsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" class="btn-product rakuten">楽天市場で見る</a>
-                </li>
-                <li>
-                  <span class="fc-name">SwitchBot W3800510<small>最小運転音28dB・アプリ制御 — Amazon 13,980円</small></span>
-                  <a href="https://www.amazon.co.jp/dp/B0C9TKSP8V/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product primary">Amazonで見る</a>
-                  <a href="https://hb.afl.rakuten.co.jp/ichiba/0dd2ba84.c76c4bb9.0dd2ba85.a3a81be4/?pc=https%3A%2F%2Fproduct.rakuten.co.jp%2Fproduct%2F-%2Ff21809b1694fa34c729b6db08ef6f515%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjEsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" class="btn-product rakuten">楽天市場で見る</a>
-                </li>
-              </ul>
-            </div>
-
+            </section>
           </div>
         </article>
 
         <!-- サイドバー -->
-        <aside class="sidebar">
+        <aside class="sidebar" id="pv-summary">
 
           <div class="sidebar-card">
             <h3>総合スコア</h3>
@@ -597,5 +607,6 @@
   </footer>
 
   <script src="../js/main.js"></script>
+  <script src="../js/article-v2.js" defer></script>
 </body>
 </html>

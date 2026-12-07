@@ -253,6 +253,7 @@
   </style>
   <link rel="icon" href="/techsnap-blog/images/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/techsnap-blog/images/icon.svg">
+  <link rel="stylesheet" href="../css/article-v2.css">
 </head>
 <body>
 
@@ -279,7 +280,7 @@
 
   <main>
     <div class="container">
-      <div class="article-wrap has-sidebar">
+      <div class="article-wrap has-sidebar pv-wrap" data-layout="v2">
 
         <article>
           <div class="breadcrumb">
@@ -301,217 +302,225 @@
             <figure><img src="../images/ninja-blast-max-bc251jiv.jpg" alt="Ninja Blast Max BC251JIV コードレスポータブルブレンダー アイボリー"></figure>
           </div>
 
+          <nav class="pv-tabs" aria-label="この記事の目次">
+            <a href="#sec-1">同じ「Blast」でも中身は別モデル</a>
+            <a href="#sec-2">容量とバッテリー持ち、実際どれくらい変わるのか</a>
+            <a href="#sec-3">Ninja Blast Max</a>
+            <a href="#sec-4">Ninja Blast</a>
+            <a href="#sec-5">まとめ｜使う頻度と容量で選べば失敗しない</a>
+            <a href="#pv-summary">スコア・関連記事</a>
+          </nav>
           <div class="article-body">
+            <section class="pv-panel pv-lead">
+              <p>Amazonで「Ninja Blast」を検索すると、名前がほぼ同じの2機種が並ぶ。無印の「Ninja Blast」と、上位モデルの「Ninja Blast Max」。見た目もどちらもコードレスの縦長ボトル型で、パッと見の違いがわかりにくい。実際は容量・充電方式・ボタン配置まで別物と言っていいくらい仕様が離れている。価格差を払う価値があるかどうかを、スペックから整理した。</p>
 
-            <p>Amazonで「Ninja Blast」を検索すると、名前がほぼ同じの2機種が並ぶ。無印の「Ninja Blast」と、上位モデルの「Ninja Blast Max」。見た目もどちらもコードレスの縦長ボトル型で、パッと見の違いがわかりにくい。実際は容量・充電方式・ボタン配置まで別物と言っていいくらい仕様が離れている。価格差を払う価値があるかどうかを、スペックから整理した。</p>
-
-            <div class="verdict-box">
-              <p class="verdict-label">この記事の結論</p>
-              <ul class="verdict-list">
-                <li>
-                  <span class="v-for">氷やプロテインを日常的に使う、容量に余裕がほしい人</span>
-                  <span class="v-name"><a href="#max">Ninja Blast Max</a><span class="v-best">BEST</span>
-                    <span class="v-spec">22oz・3モード・約44回分の充電持続 — ¥13,860</span>
-                  </span>
-                </li>
-                <li>
-                  <span class="v-for">1杯分をサッと作りたい人、価格と軽さを優先したい人</span>
-                  <span class="v-name"><a href="#blast">Ninja Blast</a>
-                    <span class="v-spec">18oz・USB-C充電・約15回分の充電持続 — Amazon ¥11,385 / 楽天 ¥7,700</span>
-                  </span>
-                </li>
-              </ul>
-            </div>
-
-            <h2>同じ「Blast」でも中身は別モデル</h2>
-
-            <p>両機種とも、氷やフルーツを砕く刃（Blast/CrushBladeアセンブリ）を内蔵したコードレスのボトル型ブレンダーで、本体そのままボトルとして飲めるのは共通点だ。ただし容量はBlastが18oz（約530ml）、Blast Maxが22oz（約650ml）と一回り大きい。ボトルが着脱式の「Twist & Go」構造になっているのもMaxだけの仕様で、洗い物のしやすさにも関わってくる。</p>
-            <p>操作面の違いも大きい。Blastは電源ボタンとStart/Stopボタンの2つだけのシンプル構成で、迷わず使える代わりに機能は「回すか止めるか」に絞られる。Blast Maxは「Blend」「Crush」を選べるダイヤル式で、公式には3つのAuto-IQプログラム（スムージー・クラッシュ・ブレンド）を搭載する。氷を砕く頻度が高いなら、この専用モードの有無は仕上がりの差につながりやすい。</p>
-
-            <div class="compare-grid">
-              <div class="compare-card pick">
-                <p class="role">迷ったらこれ</p>
-                <img src="../images/ninja-blast-max-bc251jiv.jpg" alt="Ninja Blast Max BC251JIV コードレスポータブルブレンダー アイボリー">
-                <p class="name">Ninja Blast Max</p>
-                <p class="price">¥13,860</p>
-                <ul class="mini-specs">
-                  <li>22oz・Twist &amp; Go着脱式ボトル</li>
-                  <li>3つのAuto-IQプログラム搭載</li>
-                  <li>フル充電で約44回分の使用目安</li>
+              <div class="verdict-box">
+                <p class="verdict-label">この記事の結論</p>
+                <ul class="verdict-list">
+                  <li>
+                    <span class="v-for">氷やプロテインを日常的に使う、容量に余裕がほしい人</span>
+                    <span class="v-name"><a href="#max">Ninja Blast Max</a><span class="v-best">BEST</span>
+                      <span class="v-spec">22oz・3モード・約44回分の充電持続 — ¥13,860</span>
+                    </span>
+                  </li>
+                  <li>
+                    <span class="v-for">1杯分をサッと作りたい人、価格と軽さを優先したい人</span>
+                    <span class="v-name"><a href="#blast">Ninja Blast</a>
+                      <span class="v-spec">18oz・USB-C充電・約15回分の充電持続 — Amazon ¥11,385 / 楽天 ¥7,700</span>
+                    </span>
+                  </li>
                 </ul>
-                <a href="#max" class="jump">詳細へ ↓</a>
               </div>
-              <div class="compare-card">
-                <p class="role">価格と軽さ優先</p>
-                <img src="../images/ninja-blast-bc151jbk.jpg" alt="Ninja Blast BC151JBK コードレスポータブルブレンダー ブラック">
-                <p class="name">Ninja Blast</p>
-                <p class="price">Amazon ¥11,385 / 楽天 ¥7,700</p>
-                <ul class="mini-specs">
-                  <li>18oz・USB-Cでどこでも充電可</li>
-                  <li>電源＋Start/Stopのシンプル操作</li>
-                  <li>フル充電で約15回分の使用目安</li>
-                </ul>
-                <a href="#blast" class="jump">詳細へ ↓</a>
+            </section>
+            <section class="pv-panel" id="sec-1">
+              <h2>同じ「Blast」でも中身は別モデル</h2>
+              <p>両機種とも、氷やフルーツを砕く刃（Blast/CrushBladeアセンブリ）を内蔵したコードレスのボトル型ブレンダーで、本体そのままボトルとして飲めるのは共通点だ。ただし容量はBlastが18oz（約530ml）、Blast Maxが22oz（約650ml）と一回り大きい。ボトルが着脱式の「Twist & Go」構造になっているのもMaxだけの仕様で、洗い物のしやすさにも関わってくる。</p>
+              <p>操作面の違いも大きい。Blastは電源ボタンとStart/Stopボタンの2つだけのシンプル構成で、迷わず使える代わりに機能は「回すか止めるか」に絞られる。Blast Maxは「Blend」「Crush」を選べるダイヤル式で、公式には3つのAuto-IQプログラム（スムージー・クラッシュ・ブレンド）を搭載する。氷を砕く頻度が高いなら、この専用モードの有無は仕上がりの差につながりやすい。</p>
+
+              <div class="compare-grid">
+                <div class="compare-card pick">
+                  <p class="role">迷ったらこれ</p>
+                  <img src="../images/ninja-blast-max-bc251jiv.jpg" alt="Ninja Blast Max BC251JIV コードレスポータブルブレンダー アイボリー">
+                  <p class="name">Ninja Blast Max</p>
+                  <p class="price">¥13,860</p>
+                  <ul class="mini-specs">
+                    <li>22oz・Twist &amp; Go着脱式ボトル</li>
+                    <li>3つのAuto-IQプログラム搭載</li>
+                    <li>フル充電で約44回分の使用目安</li>
+                  </ul>
+                  <a href="#max" class="jump">詳細へ ↓</a>
+                </div>
+                <div class="compare-card">
+                  <p class="role">価格と軽さ優先</p>
+                  <img src="../images/ninja-blast-bc151jbk.jpg" alt="Ninja Blast BC151JBK コードレスポータブルブレンダー ブラック">
+                  <p class="name">Ninja Blast</p>
+                  <p class="price">Amazon ¥11,385 / 楽天 ¥7,700</p>
+                  <ul class="mini-specs">
+                    <li>18oz・USB-Cでどこでも充電可</li>
+                    <li>電源＋Start/Stopのシンプル操作</li>
+                    <li>フル充電で約15回分の使用目安</li>
+                  </ul>
+                  <a href="#blast" class="jump">詳細へ ↓</a>
+                </div>
               </div>
-            </div>
 
-            <div class="compare-table-wrap">
-              <table class="compare-table">
-                <thead>
-                  <tr>
-                    <th>項目</th>
-                    <th>Ninja Blast Max<span class="th-best">BEST</span></th>
-                    <th>Ninja Blast</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th>参考価格</th>
-                    <td class="is-compact" data-label="Ninja Blast Max">¥13,860</td>
-                    <td class="is-compact" data-label="Ninja Blast"><span class="best">Amazon ¥11,385 / 楽天 ¥7,700</span></td>
-                  </tr>
-                  <tr>
-                    <th>容量</th>
-                    <td data-label="Ninja Blast Max"><span class="best">22oz（約650ml）</span></td>
-                    <td data-label="Ninja Blast">18oz（約530ml）</td>
-                  </tr>
-                  <tr>
-                    <th>ボトル構造</th>
-                    <td data-label="Ninja Blast Max"><span class="best">Twist &amp; Go 着脱式</span></td>
-                    <td data-label="Ninja Blast">一体型</td>
-                  </tr>
-                  <tr>
-                    <th>操作方式</th>
-                    <td data-label="Ninja Blast Max"><span class="best">Blend/Crushダイヤル・3プログラム</span></td>
-                    <td data-label="Ninja Blast">電源＋Start/Stopボタン</td>
-                  </tr>
-                  <tr>
-                    <th>充電方式</th>
-                    <td data-label="Ninja Blast Max">専用充電ベース（約3時間）</td>
-                    <td data-label="Ninja Blast"><span class="best">USB-C（約2時間）</span></td>
-                  </tr>
-                  <tr>
-                    <th>フル充電での使用目安</th>
-                    <td data-label="Ninja Blast Max"><span class="best">約44回分</span></td>
-                    <td data-label="Ninja Blast">約15回分</td>
-                  </tr>
-                  <tr>
-                    <th>刃の仕様</th>
-                    <td data-label="Ninja Blast Max">CrushBladeアセンブリ</td>
-                    <td data-label="Ninja Blast">BlastBladeアセンブリ</td>
-                  </tr>
-                  <tr>
-                    <th>食洗機対応</th>
-                    <td class="is-compact" data-label="Ninja Blast Max">対応（パーツ）</td>
-                    <td class="is-compact" data-label="Ninja Blast">対応（パーツ）</td>
-                  </tr>
-                  <tr>
-                    <th>総合スコア</th>
-                    <td class="is-compact" data-label="Ninja Blast Max"><span class="best">8.7 / 10</span></td>
-                    <td class="is-compact" data-label="Ninja Blast">8.2 / 10</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p class="table-note">太字＝各項目で仕様がより優れる、または優位な項目。使用目安回数はメーカー公表値の参考情報であり、使用環境（食材の硬さ・投入量）によって変動する。価格は執筆時点の参考価格で、変動する場合がある。</p>
+              <div class="compare-table-wrap">
+                <table class="compare-table">
+                  <thead>
+                    <tr>
+                      <th>項目</th>
+                      <th>Ninja Blast Max<span class="th-best">BEST</span></th>
+                      <th>Ninja Blast</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th>参考価格</th>
+                      <td class="is-compact" data-label="Ninja Blast Max">¥13,860</td>
+                      <td class="is-compact" data-label="Ninja Blast"><span class="best">Amazon ¥11,385 / 楽天 ¥7,700</span></td>
+                    </tr>
+                    <tr>
+                      <th>容量</th>
+                      <td data-label="Ninja Blast Max"><span class="best">22oz（約650ml）</span></td>
+                      <td data-label="Ninja Blast">18oz（約530ml）</td>
+                    </tr>
+                    <tr>
+                      <th>ボトル構造</th>
+                      <td data-label="Ninja Blast Max"><span class="best">Twist &amp; Go 着脱式</span></td>
+                      <td data-label="Ninja Blast">一体型</td>
+                    </tr>
+                    <tr>
+                      <th>操作方式</th>
+                      <td data-label="Ninja Blast Max"><span class="best">Blend/Crushダイヤル・3プログラム</span></td>
+                      <td data-label="Ninja Blast">電源＋Start/Stopボタン</td>
+                    </tr>
+                    <tr>
+                      <th>充電方式</th>
+                      <td data-label="Ninja Blast Max">専用充電ベース（約3時間）</td>
+                      <td data-label="Ninja Blast"><span class="best">USB-C（約2時間）</span></td>
+                    </tr>
+                    <tr>
+                      <th>フル充電での使用目安</th>
+                      <td data-label="Ninja Blast Max"><span class="best">約44回分</span></td>
+                      <td data-label="Ninja Blast">約15回分</td>
+                    </tr>
+                    <tr>
+                      <th>刃の仕様</th>
+                      <td data-label="Ninja Blast Max">CrushBladeアセンブリ</td>
+                      <td data-label="Ninja Blast">BlastBladeアセンブリ</td>
+                    </tr>
+                    <tr>
+                      <th>食洗機対応</th>
+                      <td class="is-compact" data-label="Ninja Blast Max">対応（パーツ）</td>
+                      <td class="is-compact" data-label="Ninja Blast">対応（パーツ）</td>
+                    </tr>
+                    <tr>
+                      <th>総合スコア</th>
+                      <td class="is-compact" data-label="Ninja Blast Max"><span class="best">8.7 / 10</span></td>
+                      <td class="is-compact" data-label="Ninja Blast">8.2 / 10</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="table-note">太字＝各項目で仕様がより優れる、または優位な項目。使用目安回数はメーカー公表値の参考情報であり、使用環境（食材の硬さ・投入量）によって変動する。価格は執筆時点の参考価格で、変動する場合がある。</p>
+            </section>
+            <section class="pv-panel" id="sec-2">
+              <h2>容量とバッテリー持ち、実際どれくらい変わるのか</h2>
+              <h3>22ozと18oz、4ozの差は「もう1回分」に近い</h3>
+              <p>容量差は4oz（約120ml）。数字だけ見ると小さく感じるが、プロテインやスムージーを粉と水・牛乳で作る場合、この差で「もう少し量が欲しかった」を回避できるかどうかが変わる。作り置きせず毎回使い切るスタイルなら、この差だけで選ぶ理由になる。</p>
+              <p>バッテリー持ちの差はさらに開きが大きい。メーカー公表値ではBlast Maxがフル充電で約44回分、Blastが約15回分の使用目安とされている。毎日使うと数日〜1週間で充電要否が変わってくる計算になり、頻度が高い人ほどBlast Maxの余裕が効いてくる。一方でBlastはUSB-C充電に対応しているため、モバイルバッテリーや普段使いのケーブルで継ぎ足し充電がしやすい。回数は少なくても「切れたらすぐ充電できる」気軽さがある。</p>
+            </section>
+            <section class="pv-panel" id="sec-3">
+              <h2 id="max"><span class="h2-no">01</span>Ninja Blast Max｜容量・パワー・モード数で上回る上位機</h2>
+              <p class="fit-line">→ <strong>氷やプロテインを日常的に使う人、洗いやすさも重視したい人</strong>に。</p>
 
-            <h2>容量とバッテリー持ち、実際どれくらい変わるのか</h2>
+              <div class="pros-cons">
+                <div class="pc-box pros">
+                  <p class="pc-title">良かった点</p>
+                  <ul>
+                    <li><strong>22ozとBlastより一回り大きい容量。</strong><br>粉と液体を合わせて作るプロテインやスムージーで、量的な余裕を感じやすい。</li>
+                    <li><strong>Blend/Crushのダイヤルと3つのAuto-IQプログラムを搭載。</strong><br>氷を砕くモードが独立しているぶん、冷凍フルーツや氷を使う頻度が高い人と相性がいい。</li>
+                    <li><strong>Twist &amp; Go構造でボトルが本体から着脱できる。</strong><br>洗浄や持ち運び時の取り回しがしやすい。</li>
+                    <li><strong>フル充電で約44回分の使用目安。</strong><br>毎日使っても充電の頻度を抑えやすい。</li>
+                  </ul>
+                </div>
+                <div class="pc-box cons">
+                  <p class="pc-title">気になった点</p>
+                  <ul>
+                    <li><strong>参考価格はBlastのAmazon価格より2,000円以上高い。</strong><br>楽天のBlast価格と比べると差はさらに開くため、価格を最優先するならBlastが候補になる。</li>
+                    <li><strong>充電は専用ベースが前提。</strong><br>BlastのようなUSB-C充電の手軽さはない。</li>
+                    <li><strong>本体サイズがBlastより一回り大きい。</strong><br>バッグに入れて毎日持ち歩く用途では、携帯性はBlastに分がある。</li>
+                  </ul>
+                </div>
+              </div>
 
-            <h3>22ozと18oz、4ozの差は「もう1回分」に近い</h3>
-            <p>容量差は4oz（約120ml）。数字だけ見ると小さく感じるが、プロテインやスムージーを粉と水・牛乳で作る場合、この差で「もう少し量が欲しかった」を回避できるかどうかが変わる。作り置きせず毎回使い切るスタイルなら、この差だけで選ぶ理由になる。</p>
-            <p>バッテリー持ちの差はさらに開きが大きい。メーカー公表値ではBlast Maxがフル充電で約44回分、Blastが約15回分の使用目安とされている。毎日使うと数日〜1週間で充電要否が変わってくる計算になり、頻度が高い人ほどBlast Maxの余裕が効いてくる。一方でBlastはUSB-C充電に対応しているため、モバイルバッテリーや普段使いのケーブルで継ぎ足し充電がしやすい。回数は少なくても「切れたらすぐ充電できる」気軽さがある。</p>
+              <p class="product-cta">
+                <a href="https://www.amazon.co.jp/dp/B0F4QBNHSB/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product primary">Ninja Blast MaxをAmazonで見る</a>
+                <a href="https://hb.afl.rakuten.co.jp/ichiba/0dd2ba84.c76c4bb9.0dd2ba85.a3a81be4/?pc=https%3A%2F%2Fproduct.rakuten.co.jp%2Fproduct%2F-%2F68aa7134adeae25f5e9d7c34d3078ca4%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjEsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" class="btn-product rakuten">楽天市場で最新価格を見る</a>
+              </p>
+            </section>
+            <section class="pv-panel" id="sec-4">
+              <h2 id="blast"><span class="h2-no">02</span>Ninja Blast｜価格と軽さで選ぶベーシックモデル</h2>
+              <p class="fit-line">→ <strong>1杯分をサッと作りたい人、価格を抑えたい人</strong>に。</p>
 
-            <h2 id="max"><span class="h2-no">01</span>Ninja Blast Max｜容量・パワー・モード数で上回る上位機</h2>
+              <div class="pros-cons">
+                <div class="pc-box pros">
+                  <p class="pc-title">良かった点</p>
+                  <ul>
+                    <li><strong>楽天では¥7,700とBlast Maxより大きく安い。</strong><br>Amazon価格（¥11,385）で見てもBlast Maxより2,000円以上抑えられる。</li>
+                    <li><strong>USB-C充電に対応。</strong><br>モバイルバッテリーや普段使いのケーブルで気軽に継ぎ足し充電できる。</li>
+                    <li><strong>電源＋Start/Stopのシンプル操作。</strong><br>複数モードを使い分ける必要がなく、迷わず使い始められる。</li>
+                    <li><strong>本体がコンパクトで持ち運びやすい。</strong><br>ジムやオフィスへの携帯用途に向く。</li>
+                  </ul>
+                </div>
+                <div class="pc-box cons">
+                  <p class="pc-title">気になった点</p>
+                  <ul>
+                    <li><strong>容量は18oz。</strong><br>粉と液体をたっぷり入れたい人にはBlast Maxの22ozのほうが余裕がある。</li>
+                    <li><strong>フル充電での使用目安は約15回分。</strong><br>Blast Maxと比べると充電頻度は上がりやすい。</li>
+                    <li><strong>Auto-IQのような専用モードはない。</strong><br>氷を砕く頻度が高い用途ではBlast Maxのほうが仕上がりの安定感が出やすい。</li>
+                  </ul>
+                </div>
+              </div>
 
-            <p class="fit-line">→ <strong>氷やプロテインを日常的に使う人、洗いやすさも重視したい人</strong>に。</p>
+              <p class="product-cta">
+                <a href="https://www.amazon.co.jp/dp/B0D7LSCS31/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product primary">Ninja BlastをAmazonで見る</a>
+                <a href="https://hb.afl.rakuten.co.jp/ichiba/55d5b0a3.206c45b0.55d5b0aa.d3f2d5f9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshark%2Fbc151j%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" class="btn-product rakuten">楽天市場で最新価格を見る</a>
+              </p>
+            </section>
+            <section class="pv-panel" id="sec-5">
+              <h2>まとめ｜使う頻度と容量で選べば失敗しない</h2>
+              <p>名前は似ていても、Blast Maxは容量・充電持続・操作モードのすべてでBlastを上回る上位モデルだ。氷やプロテインを日常的に使い、少しでも仕上がりと余裕を求めるなら、この記事ではBlast Maxをベストとした。価格差はAmazon同士で2,000円ほど、楽天のBlast価格と比べればさらに開くが、使用頻度が高いほどこの差は回収しやすい。</p>
+              <p>逆に、量より価格と軽さを優先したい人、1杯分をサッと作れれば十分という人にはBlastで不足はない。USB-C充電の手軽さも、こまめに使うスタイルには相性がいい。「どれだけ頻繁に、どれだけの量を作るか」を自分の生活に当てはめて選べば、どちらを選んでも後悔はしにくい。</p>
 
-            <div class="pros-cons">
-              <div class="pc-box pros">
-                <p class="pc-title">良かった点</p>
+              <div class="amazon-btn-wrap">
+                <a href="https://www.amazon.co.jp/dp/B0F4QBNHSB/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="amazon-btn">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13.12 2.06C9.07 1.65 5.36 3.69 3.35 6.98 1.18 10.54 1.62 15.07 4.22 18.1l.82-.63C3.02 15.04 2.61 11.1 4.55 7.9c1.83-3.06 5.19-4.86 8.8-4.48 3.25.34 6.04 2.36 7.45 5.28.13.27.25.55.36.83.11.29.2.58.28.88.07.29.12.59.16.88.03.29.05.59.05.88 0 .3-.02.6-.06.9-.04.31-.09.61-.16.91-.07.3-.16.59-.27.88-.11.29-.23.57-.36.84-1.42 2.9-4.21 4.88-7.46 5.19-.63.06-1.27.06-1.9 0-1.22-.13-2.39-.48-3.46-1.03-.3-.16-.59-.33-.87-.52-.06-.04-.12-.09-.18-.13l-.64.83c.06.05.13.09.19.14.29.21.59.4.9.57 1.15.6 2.41.98 3.72 1.12.72.08 1.44.08 2.16 0 3.63-.38 6.78-2.61 8.35-5.87.14-.3.28-.6.39-.91.12-.31.21-.63.29-.95.08-.32.14-.65.18-1.01.04-.33.06-.67.06-1.01 0-.34-.02-.68-.06-1.01-.04-.33-.1-.66-.18-.98-.08-.32-.18-.64-.3-.95-.12-.31-.25-.62-.4-.92-1.58-3.24-4.72-5.45-8.35-5.82zm3.91 13.54c-2.08 1.27-4.72 1.59-7.35.69l-.32 1c2.91 1 5.84.65 8.15-.77l-.48-.92zm1.26-1.39c-.14-.19-.36-.28-.59-.22-2.47.74-5.34.93-7.97.2l-.27 1.01c2.84.79 5.89.59 8.54-.2.34-.1.44-.58.29-.79z"/></svg>
+                  Ninja Blast MaxをAmazonで見る
+                </a>
+              </div>
+
+              <div class="final-cta">
+                <p class="final-cta-label">今回比較した2機種の購入リンク</p>
                 <ul>
-                  <li><strong>22ozとBlastより一回り大きい容量。</strong><br>粉と液体を合わせて作るプロテインやスムージーで、量的な余裕を感じやすい。</li>
-                  <li><strong>Blend/Crushのダイヤルと3つのAuto-IQプログラムを搭載。</strong><br>氷を砕くモードが独立しているぶん、冷凍フルーツや氷を使う頻度が高い人と相性がいい。</li>
-                  <li><strong>Twist &amp; Go構造でボトルが本体から着脱できる。</strong><br>洗浄や持ち運び時の取り回しがしやすい。</li>
-                  <li><strong>フル充電で約44回分の使用目安。</strong><br>毎日使っても充電の頻度を抑えやすい。</li>
+                  <li>
+                    <span class="fc-name">Ninja Blast Max<small>22oz・3プログラム・Twist &amp; Go — ¥13,860</small></span>
+                    <a href="https://www.amazon.co.jp/dp/B0F4QBNHSB/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product primary">Amazonで見る</a>
+                    <a href="https://hb.afl.rakuten.co.jp/ichiba/0dd2ba84.c76c4bb9.0dd2ba85.a3a81be4/?pc=https%3A%2F%2Fproduct.rakuten.co.jp%2Fproduct%2F-%2F68aa7134adeae25f5e9d7c34d3078ca4%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjEsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" class="btn-product rakuten">楽天市場で見る</a>
+                  </li>
+                  <li>
+                    <span class="fc-name">Ninja Blast<small>18oz・USB-C充電 — Amazon ¥11,385 / 楽天 ¥7,700</small></span>
+                    <a href="https://www.amazon.co.jp/dp/B0D7LSCS31/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product primary">Amazonで見る</a>
+                    <a href="https://hb.afl.rakuten.co.jp/ichiba/55d5b0a3.206c45b0.55d5b0aa.d3f2d5f9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshark%2Fbc151j%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" class="btn-product rakuten">楽天市場で見る</a>
+                  </li>
                 </ul>
               </div>
-              <div class="pc-box cons">
-                <p class="pc-title">気になった点</p>
-                <ul>
-                  <li><strong>参考価格はBlastのAmazon価格より2,000円以上高い。</strong><br>楽天のBlast価格と比べると差はさらに開くため、価格を最優先するならBlastが候補になる。</li>
-                  <li><strong>充電は専用ベースが前提。</strong><br>BlastのようなUSB-C充電の手軽さはない。</li>
-                  <li><strong>本体サイズがBlastより一回り大きい。</strong><br>バッグに入れて毎日持ち歩く用途では、携帯性はBlastに分がある。</li>
-                </ul>
-              </div>
-            </div>
-
-            <p class="product-cta">
-              <a href="https://www.amazon.co.jp/dp/B0F4QBNHSB/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product primary">Ninja Blast MaxをAmazonで見る</a>
-              <a href="https://hb.afl.rakuten.co.jp/ichiba/0dd2ba84.c76c4bb9.0dd2ba85.a3a81be4/?pc=https%3A%2F%2Fproduct.rakuten.co.jp%2Fproduct%2F-%2F68aa7134adeae25f5e9d7c34d3078ca4%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjEsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" class="btn-product rakuten">楽天市場で最新価格を見る</a>
-            </p>
-
-            <h2 id="blast"><span class="h2-no">02</span>Ninja Blast｜価格と軽さで選ぶベーシックモデル</h2>
-
-            <p class="fit-line">→ <strong>1杯分をサッと作りたい人、価格を抑えたい人</strong>に。</p>
-
-            <div class="pros-cons">
-              <div class="pc-box pros">
-                <p class="pc-title">良かった点</p>
-                <ul>
-                  <li><strong>楽天では¥7,700とBlast Maxより大きく安い。</strong><br>Amazon価格（¥11,385）で見てもBlast Maxより2,000円以上抑えられる。</li>
-                  <li><strong>USB-C充電に対応。</strong><br>モバイルバッテリーや普段使いのケーブルで気軽に継ぎ足し充電できる。</li>
-                  <li><strong>電源＋Start/Stopのシンプル操作。</strong><br>複数モードを使い分ける必要がなく、迷わず使い始められる。</li>
-                  <li><strong>本体がコンパクトで持ち運びやすい。</strong><br>ジムやオフィスへの携帯用途に向く。</li>
-                </ul>
-              </div>
-              <div class="pc-box cons">
-                <p class="pc-title">気になった点</p>
-                <ul>
-                  <li><strong>容量は18oz。</strong><br>粉と液体をたっぷり入れたい人にはBlast Maxの22ozのほうが余裕がある。</li>
-                  <li><strong>フル充電での使用目安は約15回分。</strong><br>Blast Maxと比べると充電頻度は上がりやすい。</li>
-                  <li><strong>Auto-IQのような専用モードはない。</strong><br>氷を砕く頻度が高い用途ではBlast Maxのほうが仕上がりの安定感が出やすい。</li>
-                </ul>
-              </div>
-            </div>
-
-            <p class="product-cta">
-              <a href="https://www.amazon.co.jp/dp/B0D7LSCS31/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product primary">Ninja BlastをAmazonで見る</a>
-              <a href="https://hb.afl.rakuten.co.jp/ichiba/55d5b0a3.206c45b0.55d5b0aa.d3f2d5f9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshark%2Fbc151j%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" class="btn-product rakuten">楽天市場で最新価格を見る</a>
-            </p>
-
-            <h2>まとめ｜使う頻度と容量で選べば失敗しない</h2>
-
-            <p>名前は似ていても、Blast Maxは容量・充電持続・操作モードのすべてでBlastを上回る上位モデルだ。氷やプロテインを日常的に使い、少しでも仕上がりと余裕を求めるなら、この記事ではBlast Maxをベストとした。価格差はAmazon同士で2,000円ほど、楽天のBlast価格と比べればさらに開くが、使用頻度が高いほどこの差は回収しやすい。</p>
-            <p>逆に、量より価格と軽さを優先したい人、1杯分をサッと作れれば十分という人にはBlastで不足はない。USB-C充電の手軽さも、こまめに使うスタイルには相性がいい。「どれだけ頻繁に、どれだけの量を作るか」を自分の生活に当てはめて選べば、どちらを選んでも後悔はしにくい。</p>
-
-            <div class="amazon-btn-wrap">
-              <a href="https://www.amazon.co.jp/dp/B0F4QBNHSB/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="amazon-btn">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13.12 2.06C9.07 1.65 5.36 3.69 3.35 6.98 1.18 10.54 1.62 15.07 4.22 18.1l.82-.63C3.02 15.04 2.61 11.1 4.55 7.9c1.83-3.06 5.19-4.86 8.8-4.48 3.25.34 6.04 2.36 7.45 5.28.13.27.25.55.36.83.11.29.2.58.28.88.07.29.12.59.16.88.03.29.05.59.05.88 0 .3-.02.6-.06.9-.04.31-.09.61-.16.91-.07.3-.16.59-.27.88-.11.29-.23.57-.36.84-1.42 2.9-4.21 4.88-7.46 5.19-.63.06-1.27.06-1.9 0-1.22-.13-2.39-.48-3.46-1.03-.3-.16-.59-.33-.87-.52-.06-.04-.12-.09-.18-.13l-.64.83c.06.05.13.09.19.14.29.21.59.4.9.57 1.15.6 2.41.98 3.72 1.12.72.08 1.44.08 2.16 0 3.63-.38 6.78-2.61 8.35-5.87.14-.3.28-.6.39-.91.12-.31.21-.63.29-.95.08-.32.14-.65.18-1.01.04-.33.06-.67.06-1.01 0-.34-.02-.68-.06-1.01-.04-.33-.1-.66-.18-.98-.08-.32-.18-.64-.3-.95-.12-.31-.25-.62-.4-.92-1.58-3.24-4.72-5.45-8.35-5.82zm3.91 13.54c-2.08 1.27-4.72 1.59-7.35.69l-.32 1c2.91 1 5.84.65 8.15-.77l-.48-.92zm1.26-1.39c-.14-.19-.36-.28-.59-.22-2.47.74-5.34.93-7.97.2l-.27 1.01c2.84.79 5.89.59 8.54-.2.34-.1.44-.58.29-.79z"/></svg>
-                Ninja Blast MaxをAmazonで見る
-              </a>
-            </div>
-
-            <div class="final-cta">
-              <p class="final-cta-label">今回比較した2機種の購入リンク</p>
-              <ul>
-                <li>
-                  <span class="fc-name">Ninja Blast Max<small>22oz・3プログラム・Twist &amp; Go — ¥13,860</small></span>
-                  <a href="https://www.amazon.co.jp/dp/B0F4QBNHSB/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product primary">Amazonで見る</a>
-                  <a href="https://hb.afl.rakuten.co.jp/ichiba/0dd2ba84.c76c4bb9.0dd2ba85.a3a81be4/?pc=https%3A%2F%2Fproduct.rakuten.co.jp%2Fproduct%2F-%2F68aa7134adeae25f5e9d7c34d3078ca4%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjEsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" class="btn-product rakuten">楽天市場で見る</a>
-                </li>
-                <li>
-                  <span class="fc-name">Ninja Blast<small>18oz・USB-C充電 — Amazon ¥11,385 / 楽天 ¥7,700</small></span>
-                  <a href="https://www.amazon.co.jp/dp/B0D7LSCS31/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product primary">Amazonで見る</a>
-                  <a href="https://hb.afl.rakuten.co.jp/ichiba/55d5b0a3.206c45b0.55d5b0aa.d3f2d5f9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshark%2Fbc151j%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" class="btn-product rakuten">楽天市場で見る</a>
-                </li>
-              </ul>
-            </div>
-
+            </section>
           </div>
         </article>
 
         <!-- サイドバー -->
-        <aside class="sidebar">
+        <aside class="sidebar" id="pv-summary">
 
           <div class="sidebar-card">
             <h3>総合スコア</h3>
@@ -570,5 +579,6 @@
   </footer>
 
   <script src="../js/main.js"></script>
+  <script src="../js/article-v2.js" defer></script>
 </body>
 </html>

@@ -236,6 +236,7 @@
   </style>
   <link rel="icon" href="/techsnap-blog/images/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/techsnap-blog/images/icon.svg">
+  <link rel="stylesheet" href="../css/article-v2.css">
 </head>
 <body>
 
@@ -262,7 +263,7 @@
 
   <main style="padding-top: 60px;">
     <div class="container">
-      <div class="article-wrap has-sidebar">
+      <div class="article-wrap has-sidebar pv-wrap" data-layout="v2">
 
         <!-- 本文 -->
         <article>
@@ -280,331 +281,340 @@
             <p class="meta">2026年6月29日</p>
           </header>
 
+          <nav class="pv-tabs" aria-label="この記事の目次">
+            <a href="#sec-1">4枚のスペックを一覧で比べる</a>
+            <a href="#sec-2">まず「UHS-IとUHS-IIって何が違うの？」を解消する</a>
+            <a href="#sec-3">Gigastone 4K Camera Pro</a>
+            <a href="#sec-4">SanDisk Extreme</a>
+            <a href="#sec-5">Lexar Professional 1667x</a>
+            <a href="#sec-6">ELECOM UHS-II V60</a>
+            <a href="#pv-summary">スコア・関連記事</a>
+          </nav>
           <div class="article-body">
+            <section class="pv-panel pv-lead">
+              <p>SDカードって、正直どれでもいいと思っていた時期がある。容量さえ足りれば。でも40コマ/秒連写をバッファ詰まりなしで使い切るようになってから、考えが変わった。</p>
 
-            <p>SDカードって、正直どれでもいいと思っていた時期がある。容量さえ足りれば。でも40コマ/秒連写をバッファ詰まりなしで使い切るようになってから、考えが変わった。</p>
+              <p>スペックシートの「読込速度」だけ見ても、実際の撮影体験には直結しない。書き込み速度、規格、カメラ本体との相性——全部込みで「使えるカード」かどうかが決まる。今回は実際に使い比べた4枚を、忖度なしで並べる。</p>
 
-            <p>スペックシートの「読込速度」だけ見ても、実際の撮影体験には直結しない。書き込み速度、規格、カメラ本体との相性——全部込みで「使えるカード」かどうかが決まる。今回は実際に使い比べた4枚を、忖度なしで並べる。</p>
-
-            <div class="intro-box">
-              <strong>この記事で比べる4枚</strong><br>
-              ① Gigastone 4K Camera Pro 256GB（UHS-I V30）<br>
-              ② SanDisk Extreme 256GB（UHS-I V30）<br>
-              ③ Lexar Professional 1667x 256GB（UHS-II V60）<strong>← 個人的に実際に使っている</strong><br>
-              ④ ELECOM UHS-II V60 256GB（UHS-II V60）
-            </div>
-
-            <div class="verdict-box">
-              <p class="verdict-label">この記事の結論</p>
-              <ul class="verdict-list">
-                <li>
-                  <span class="v-for">UHS-II対応カメラで、コスパ最優先の人</span>
-                  <span class="v-name"><a href="#lexar">Lexar Professional 1667x</a><span class="v-best">BEST</span>
-                    <span class="v-spec">UHS-II V60・読込最大250MB/s・無期限保証（個人的に実際に使用中）</span>
-                  </span>
-                </li>
-                <li>
-                  <span class="v-for">カメラがUHS-I対応のみ、信頼性重視の人</span>
-                  <span class="v-name"><a href="#sandisk">SanDisk Extreme</a>
-                    <span class="v-spec">UHS-I V30・読込180MB/s・書込130MB/s・無期限保証</span>
-                  </span>
-                </li>
-                <li>
-                  <span class="v-for">UHS-I機で、とにかく256GBを安く確保したい人</span>
-                  <span class="v-name"><a href="#gigastone">Gigastone 4K Camera Pro</a>
-                    <span class="v-spec">UHS-I V30・5年保証＋データ復旧</span>
-                  </span>
-                </li>
-                <li>
-                  <span class="v-for">UHS-II対応で、防水やデータ復旧サービスも欲しい人</span>
-                  <span class="v-name"><a href="#elecom">ELECOM UHS-II V60</a>
-                    <span class="v-spec">読込280MB/s・書込150MB/s・IPX7防水</span>
-                  </span>
-                </li>
-              </ul>
-            </div>
-
-            <h2 id="compare">4枚のスペックを一覧で比べる</h2>
-
-            <div class="compare-grid">
-              <div class="compare-card">
-                <p class="role">とにかく安く256GB</p>
-                <img src="../images/gigastonesd.jpg" alt="Gigastone 4K Camera Pro 256GB">
-                <p class="name">Gigastone 4K Camera Pro</p>
-                <ul class="mini-specs">
-                  <li>UHS-I / V30</li>
-                  <li>読込最大100MB/s</li>
-                  <li>5年保証＋データ復旧</li>
-                </ul>
-                <a href="#gigastone" class="jump">詳細へ ↓</a>
+              <div class="intro-box">
+                <strong>この記事で比べる4枚</strong><br>
+                ① Gigastone 4K Camera Pro 256GB（UHS-I V30）<br>
+                ② SanDisk Extreme 256GB（UHS-I V30）<br>
+                ③ Lexar Professional 1667x 256GB（UHS-II V60）<strong>← 個人的に実際に使っている</strong><br>
+                ④ ELECOM UHS-II V60 256GB（UHS-II V60）
               </div>
-              <div class="compare-card">
-                <p class="role">信頼第一の入門</p>
-                <img src="../images/sundisksd.jpg" alt="SanDisk Extreme 256GB">
-                <p class="name">SanDisk Extreme</p>
-                <ul class="mini-specs">
-                  <li>UHS-I / V30</li>
-                  <li>読込180MB/s・書込130MB/s</li>
-                  <li>無期限保証・防水◎</li>
-                </ul>
-                <a href="#sandisk" class="jump">詳細へ ↓</a>
-              </div>
-              <div class="compare-card pick">
-                <p class="role">総合ベスト</p>
-                <img src="../images/lexarsd.jpg" alt="Lexar Professional 1667x 256GB">
-                <p class="name">Lexar Professional 1667x</p>
-                <ul class="mini-specs">
-                  <li>UHS-II / V60</li>
-                  <li>読込最大250MB/s</li>
-                  <li>無期限保証・UHS-I機でも使用可</li>
-                </ul>
-                <a href="#lexar" class="jump">詳細へ ↓</a>
-              </div>
-              <div class="compare-card">
-                <p class="role">安心重視のUHS-II</p>
-                <img src="../images/elecomsd.jpg" alt="ELECOM UHS-II V60 256GB">
-                <p class="name">ELECOM UHS-II V60</p>
-                <ul class="mini-specs">
-                  <li>UHS-II / V60</li>
-                  <li>読込280MB/s・書込150MB/s</li>
-                  <li>IPX7防水・3年保証＋データ復旧</li>
-                </ul>
-                <a href="#elecom" class="jump">詳細へ ↓</a>
-              </div>
-            </div>
 
-            <div class="compare-table-wrap">
-              <table class="compare-table">
-                <thead>
-                  <tr>
-                    <th>項目</th>
-                    <th>Lexar 1667x<span class="th-best">BEST</span></th>
-                    <th>Gigastone 4K Pro</th>
-                    <th>SanDisk Extreme</th>
-                    <th>ELECOM UHS-II V60</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th>規格</th>
-                    <td class="is-compact" data-label="Lexar 1667x">UHS-II</td>
-                    <td class="is-compact" data-label="Gigastone 4K Pro">UHS-I</td>
-                    <td class="is-compact" data-label="SanDisk Extreme">UHS-I</td>
-                    <td class="is-compact" data-label="ELECOM UHS-II V60">UHS-II</td>
-                  </tr>
-                  <tr>
-                    <th>ビデオクラス</th>
-                    <td class="is-compact" data-label="Lexar 1667x">V60 / U3</td>
-                    <td data-label="Gigastone 4K Pro">V30 / U3 / A1</td>
-                    <td class="is-compact" data-label="SanDisk Extreme">V30 / U3</td>
-                    <td class="is-compact" data-label="ELECOM UHS-II V60">V60 / U3</td>
-                  </tr>
-                  <tr>
-                    <th>容量</th>
-                    <td class="is-compact" data-label="Lexar 1667x">256GB</td>
-                    <td class="is-compact" data-label="Gigastone 4K Pro">256GB</td>
-                    <td class="is-compact" data-label="SanDisk Extreme">256GB</td>
-                    <td class="is-compact" data-label="ELECOM UHS-II V60">256GB</td>
-                  </tr>
-                  <tr>
-                    <th>最大読込</th>
-                    <td class="is-compact" data-label="Lexar 1667x">250 MB/s</td>
-                    <td class="is-compact" data-label="Gigastone 4K Pro">100 MB/s</td>
-                    <td class="is-compact" data-label="SanDisk Extreme">180 MB/s</td>
-                    <td class="is-compact" data-label="ELECOM UHS-II V60"><span class="best">280 MB/s</span></td>
-                  </tr>
-                  <tr>
-                    <th>最大書込</th>
-                    <td class="is-compact" data-label="Lexar 1667x">120 MB/s</td>
-                    <td class="is-compact" data-label="Gigastone 4K Pro">記載なし</td>
-                    <td class="is-compact" data-label="SanDisk Extreme">130 MB/s</td>
-                    <td class="is-compact" data-label="ELECOM UHS-II V60"><span class="best">150 MB/s</span></td>
-                  </tr>
-                  <tr>
-                    <th>UHS-I機との互換</th>
-                    <td data-label="Lexar 1667x">○（後方互換で動作）</td>
-                    <td class="is-compact" data-label="Gigastone 4K Pro">—</td>
-                    <td class="is-compact" data-label="SanDisk Extreme">—</td>
-                    <td class="is-compact" data-label="ELECOM UHS-II V60">—</td>
-                  </tr>
-                  <tr>
-                    <th>防水</th>
-                    <td class="is-compact" data-label="Lexar 1667x">—</td>
-                    <td class="is-compact" data-label="Gigastone 4K Pro">—</td>
-                    <td class="is-compact" data-label="SanDisk Extreme">◎</td>
-                    <td class="is-compact" data-label="ELECOM UHS-II V60">◎ IPX7</td>
-                  </tr>
-                  <tr>
-                    <th>保証</th>
-                    <td class="is-compact" data-label="Lexar 1667x">無期限</td>
-                    <td class="is-compact" data-label="Gigastone 4K Pro">5年＋データ復旧</td>
-                    <td class="is-compact" data-label="SanDisk Extreme">無期限</td>
-                    <td class="is-compact" data-label="ELECOM UHS-II V60">3年＋データ復旧</td>
-                  </tr>
-                  <tr>
-                    <th>こんな人向け</th>
-                    <td data-label="Lexar 1667x">コスパ最強UHS-II</td>
-                    <td data-label="Gigastone 4K Pro">とにかく安く256GB</td>
-                    <td class="is-compact" data-label="SanDisk Extreme">信頼第一の入門</td>
-                    <td data-label="ELECOM UHS-II V60">安心重視のUHS-II</td>
-                  </tr>
-                  <tr>
-                    <th>総合スコア</th>
-                    <td class="is-compact" data-label="Lexar 1667x"><span class="best">9.4 / 10</span></td>
-                    <td class="is-compact" data-label="Gigastone 4K Pro">9.1 / 10</td>
-                    <td class="is-compact" data-label="SanDisk Extreme">9.2 / 10</td>
-                    <td class="is-compact" data-label="ELECOM UHS-II V60">9.3 / 10</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p class="table-note">太字は4枚の中でもっとも優れる値。「—」は執筆時点で各メーカーの公式情報として明記を確認できなかった項目（Gigastoneの書き込み速度公称値、各カードの防水・後方互換の記載有無など）。スペック・保証内容は変動するため購入前に必ず最新情報を確認してほしい。</p>
-
-            <h2 id="uhs">まず「UHS-IとUHS-IIって何が違うの？」を解消する</h2>
-
-            <p>SDカードで一番ややこしいのが規格の話。初心者がつまずくのはだいたいここだ。シンプルに言うと、<strong>バスの線路の数が違う</strong>。</p>
-
-            <div class="uhs-explain">
-              <div class="uhs-card">
-                <h4>UHS-I（現行主流）</h4>
-                <p>理論値最大104MB/s。ほとんどのミラーレス・一眼レフで使える。独自技術でそれ以上の速度を出す製品もある。カメラがUHS-II対応でなくてもこれで十分な場合がほとんど。</p>
-              </div>
-              <div class="uhs-card ii">
-                <h4>UHS-II（高速規格）</h4>
-                <p>カード裏面に端子列が2列ある。理論値最大312MB/s。<strong>カメラもUHS-II対応である必要がある</strong>。対応機でなければUHS-Iの速度に落ちる。EOS R6 Mark IIIはUHS-II対応。</p>
-              </div>
-            </div>
-
-            <p>つまり「高いUHS-IIカードを買えば必ず速くなる」わけではない。カメラがUHS-IIに対応していることが前提条件。まずそこを確認してほしい。</p>
-
-            <h2 id="gigastone"><span class="h2-no">01</span>Gigastone 4K Camera Pro｜とにかく安く256GBを確保する1枚</h2>
-
-            <p>「とにかく256GBを安く手に入れたい」という人の選択肢。読込100MB/sというスペックは最速ではないが、フルHD・4K動画・RAWの連写程度なら普通に動く。UHS-I機なら実用上の不満は出にくい。</p>
-
-            <p>Gigastoneはアメリカのブランドで、5年保証＋データ復旧サービス付きというのは正直この価格帯では頑張っている。ただし書き込み速度の公称値が明示されていない点はモヤつく。連写ヘビーユーザーには向かない。</p>
-
-            <p class="fit-line">→ <strong>UHS-I機で、とにかく256GBを安く確保したい人</strong>に。</p>
-
-            <div class="pros-cons">
-              <div class="pc-box pros">
-                <p class="pc-title">良かった点</p>
-                <ul>
-                  <li>この価格帯で256GBが確保できる</li>
-                  <li>5年保証＋データ復旧サービス付き</li>
-                  <li>UHS-I機なら日常撮影は問題なし</li>
+              <div class="verdict-box">
+                <p class="verdict-label">この記事の結論</p>
+                <ul class="verdict-list">
+                  <li>
+                    <span class="v-for">UHS-II対応カメラで、コスパ最優先の人</span>
+                    <span class="v-name"><a href="#lexar">Lexar Professional 1667x</a><span class="v-best">BEST</span>
+                      <span class="v-spec">UHS-II V60・読込最大250MB/s・無期限保証（個人的に実際に使用中）</span>
+                    </span>
+                  </li>
+                  <li>
+                    <span class="v-for">カメラがUHS-I対応のみ、信頼性重視の人</span>
+                    <span class="v-name"><a href="#sandisk">SanDisk Extreme</a>
+                      <span class="v-spec">UHS-I V30・読込180MB/s・書込130MB/s・無期限保証</span>
+                    </span>
+                  </li>
+                  <li>
+                    <span class="v-for">UHS-I機で、とにかく256GBを安く確保したい人</span>
+                    <span class="v-name"><a href="#gigastone">Gigastone 4K Camera Pro</a>
+                      <span class="v-spec">UHS-I V30・5年保証＋データ復旧</span>
+                    </span>
+                  </li>
+                  <li>
+                    <span class="v-for">UHS-II対応で、防水やデータ復旧サービスも欲しい人</span>
+                    <span class="v-name"><a href="#elecom">ELECOM UHS-II V60</a>
+                      <span class="v-spec">読込280MB/s・書込150MB/s・IPX7防水</span>
+                    </span>
+                  </li>
                 </ul>
               </div>
-              <div class="pc-box cons">
-                <p class="pc-title">気になった点</p>
-                <ul>
-                  <li>書き込み速度の公称値が不明——高速連写には不安が残る</li>
-                  <li>ブランドの認知度が低く、長期信頼性が未知数</li>
-                  <li>UHS-IIカメラで使っても速度向上はない</li>
-                </ul>
+            </section>
+            <section class="pv-panel" id="sec-1">
+              <h2 id="compare">4枚のスペックを一覧で比べる</h2>
+              <div class="compare-grid">
+                <div class="compare-card">
+                  <p class="role">とにかく安く256GB</p>
+                  <img src="../images/gigastonesd.jpg" alt="Gigastone 4K Camera Pro 256GB">
+                  <p class="name">Gigastone 4K Camera Pro</p>
+                  <ul class="mini-specs">
+                    <li>UHS-I / V30</li>
+                    <li>読込最大100MB/s</li>
+                    <li>5年保証＋データ復旧</li>
+                  </ul>
+                  <a href="#gigastone" class="jump">詳細へ ↓</a>
+                </div>
+                <div class="compare-card">
+                  <p class="role">信頼第一の入門</p>
+                  <img src="../images/sundisksd.jpg" alt="SanDisk Extreme 256GB">
+                  <p class="name">SanDisk Extreme</p>
+                  <ul class="mini-specs">
+                    <li>UHS-I / V30</li>
+                    <li>読込180MB/s・書込130MB/s</li>
+                    <li>無期限保証・防水◎</li>
+                  </ul>
+                  <a href="#sandisk" class="jump">詳細へ ↓</a>
+                </div>
+                <div class="compare-card pick">
+                  <p class="role">総合ベスト</p>
+                  <img src="../images/lexarsd.jpg" alt="Lexar Professional 1667x 256GB">
+                  <p class="name">Lexar Professional 1667x</p>
+                  <ul class="mini-specs">
+                    <li>UHS-II / V60</li>
+                    <li>読込最大250MB/s</li>
+                    <li>無期限保証・UHS-I機でも使用可</li>
+                  </ul>
+                  <a href="#lexar" class="jump">詳細へ ↓</a>
+                </div>
+                <div class="compare-card">
+                  <p class="role">安心重視のUHS-II</p>
+                  <img src="../images/elecomsd.jpg" alt="ELECOM UHS-II V60 256GB">
+                  <p class="name">ELECOM UHS-II V60</p>
+                  <ul class="mini-specs">
+                    <li>UHS-II / V60</li>
+                    <li>読込280MB/s・書込150MB/s</li>
+                    <li>IPX7防水・3年保証＋データ復旧</li>
+                  </ul>
+                  <a href="#elecom" class="jump">詳細へ ↓</a>
+                </div>
               </div>
-            </div>
 
-            <p class="product-cta"><a href="https://www.amazon.co.jp/dp/B093BRY83H/?tag=taijp-22" target="_blank" rel="noopener" class="btn-product">Gigastone 4K Camera Pro をAmazonで見る</a></p>
-
-            <h2 id="sandisk"><span class="h2-no">02</span>SanDisk Extreme｜UHS-Iの「定番」を素直に選ぶなら</h2>
-
-            <p>SDカードの「定番」と言えばこれ、というブランド力がある。UHS-I機を使っているなら、素直にこれを買っておけばまず間違いない。読込180MB/s・書込130MB/sという数字は、UHS-Iカードの中ではトップクラスだ。</p>
-
-            <p>防水・耐衝撃・耐X線と環境耐性も申し分ない。無期限保証も安心材料。「初めてちゃんとしたSDカードを買う」なら、個人的にはGigastoneよりこちらを勧める。価格差は数百円から千円程度のはずで、その差を払う価値はある。</p>
-
-            <p class="fit-line">→ <strong>カメラがUHS-I対応のみで、信頼性重視の人</strong>に。</p>
-
-            <div class="pros-cons">
-              <div class="pc-box pros">
-                <p class="pc-title">良かった点</p>
-                <ul>
-                  <li>書込130MB/sはUHS-I最速クラス——連写後のバッファ解放が速い</li>
-                  <li>防水・耐衝撃・無期限保証で信頼性が高い</li>
-                  <li>世界中で使われている実績。サポートも安心</li>
-                </ul>
+              <div class="compare-table-wrap">
+                <table class="compare-table">
+                  <thead>
+                    <tr>
+                      <th>項目</th>
+                      <th>Lexar 1667x<span class="th-best">BEST</span></th>
+                      <th>Gigastone 4K Pro</th>
+                      <th>SanDisk Extreme</th>
+                      <th>ELECOM UHS-II V60</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th>規格</th>
+                      <td class="is-compact" data-label="Lexar 1667x">UHS-II</td>
+                      <td class="is-compact" data-label="Gigastone 4K Pro">UHS-I</td>
+                      <td class="is-compact" data-label="SanDisk Extreme">UHS-I</td>
+                      <td class="is-compact" data-label="ELECOM UHS-II V60">UHS-II</td>
+                    </tr>
+                    <tr>
+                      <th>ビデオクラス</th>
+                      <td class="is-compact" data-label="Lexar 1667x">V60 / U3</td>
+                      <td data-label="Gigastone 4K Pro">V30 / U3 / A1</td>
+                      <td class="is-compact" data-label="SanDisk Extreme">V30 / U3</td>
+                      <td class="is-compact" data-label="ELECOM UHS-II V60">V60 / U3</td>
+                    </tr>
+                    <tr>
+                      <th>容量</th>
+                      <td class="is-compact" data-label="Lexar 1667x">256GB</td>
+                      <td class="is-compact" data-label="Gigastone 4K Pro">256GB</td>
+                      <td class="is-compact" data-label="SanDisk Extreme">256GB</td>
+                      <td class="is-compact" data-label="ELECOM UHS-II V60">256GB</td>
+                    </tr>
+                    <tr>
+                      <th>最大読込</th>
+                      <td class="is-compact" data-label="Lexar 1667x">250 MB/s</td>
+                      <td class="is-compact" data-label="Gigastone 4K Pro">100 MB/s</td>
+                      <td class="is-compact" data-label="SanDisk Extreme">180 MB/s</td>
+                      <td class="is-compact" data-label="ELECOM UHS-II V60"><span class="best">280 MB/s</span></td>
+                    </tr>
+                    <tr>
+                      <th>最大書込</th>
+                      <td class="is-compact" data-label="Lexar 1667x">120 MB/s</td>
+                      <td class="is-compact" data-label="Gigastone 4K Pro">記載なし</td>
+                      <td class="is-compact" data-label="SanDisk Extreme">130 MB/s</td>
+                      <td class="is-compact" data-label="ELECOM UHS-II V60"><span class="best">150 MB/s</span></td>
+                    </tr>
+                    <tr>
+                      <th>UHS-I機との互換</th>
+                      <td data-label="Lexar 1667x">○（後方互換で動作）</td>
+                      <td class="is-compact" data-label="Gigastone 4K Pro">—</td>
+                      <td class="is-compact" data-label="SanDisk Extreme">—</td>
+                      <td class="is-compact" data-label="ELECOM UHS-II V60">—</td>
+                    </tr>
+                    <tr>
+                      <th>防水</th>
+                      <td class="is-compact" data-label="Lexar 1667x">—</td>
+                      <td class="is-compact" data-label="Gigastone 4K Pro">—</td>
+                      <td class="is-compact" data-label="SanDisk Extreme">◎</td>
+                      <td class="is-compact" data-label="ELECOM UHS-II V60">◎ IPX7</td>
+                    </tr>
+                    <tr>
+                      <th>保証</th>
+                      <td class="is-compact" data-label="Lexar 1667x">無期限</td>
+                      <td class="is-compact" data-label="Gigastone 4K Pro">5年＋データ復旧</td>
+                      <td class="is-compact" data-label="SanDisk Extreme">無期限</td>
+                      <td class="is-compact" data-label="ELECOM UHS-II V60">3年＋データ復旧</td>
+                    </tr>
+                    <tr>
+                      <th>こんな人向け</th>
+                      <td data-label="Lexar 1667x">コスパ最強UHS-II</td>
+                      <td data-label="Gigastone 4K Pro">とにかく安く256GB</td>
+                      <td class="is-compact" data-label="SanDisk Extreme">信頼第一の入門</td>
+                      <td data-label="ELECOM UHS-II V60">安心重視のUHS-II</td>
+                    </tr>
+                    <tr>
+                      <th>総合スコア</th>
+                      <td class="is-compact" data-label="Lexar 1667x"><span class="best">9.4 / 10</span></td>
+                      <td class="is-compact" data-label="Gigastone 4K Pro">9.1 / 10</td>
+                      <td class="is-compact" data-label="SanDisk Extreme">9.2 / 10</td>
+                      <td class="is-compact" data-label="ELECOM UHS-II V60">9.3 / 10</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
-              <div class="pc-box cons">
-                <p class="pc-title">気になった点</p>
-                <ul>
-                  <li>UHS-II対応カメラを持っているなら、Lexarに乗り換えた方が費用対効果が高い</li>
-                  <li>読込180MB/sはQuickFlow Technology使用時の値で、対応リーダーが必要</li>
-                </ul>
+              <p class="table-note">太字は4枚の中でもっとも優れる値。「—」は執筆時点で各メーカーの公式情報として明記を確認できなかった項目（Gigastoneの書き込み速度公称値、各カードの防水・後方互換の記載有無など）。スペック・保証内容は変動するため購入前に必ず最新情報を確認してほしい。</p>
+            </section>
+            <section class="pv-panel" id="sec-2">
+              <h2 id="uhs">まず「UHS-IとUHS-IIって何が違うの？」を解消する</h2>
+              <p>SDカードで一番ややこしいのが規格の話。初心者がつまずくのはだいたいここだ。シンプルに言うと、<strong>バスの線路の数が違う</strong>。</p>
+
+              <div class="uhs-explain">
+                <div class="uhs-card">
+                  <h4>UHS-I（現行主流）</h4>
+                  <p>理論値最大104MB/s。ほとんどのミラーレス・一眼レフで使える。独自技術でそれ以上の速度を出す製品もある。カメラがUHS-II対応でなくてもこれで十分な場合がほとんど。</p>
+                </div>
+                <div class="uhs-card ii">
+                  <h4>UHS-II（高速規格）</h4>
+                  <p>カード裏面に端子列が2列ある。理論値最大312MB/s。<strong>カメラもUHS-II対応である必要がある</strong>。対応機でなければUHS-Iの速度に落ちる。EOS R6 Mark IIIはUHS-II対応。</p>
+                </div>
               </div>
-            </div>
 
-            <p class="product-cta"><a href="https://www.amazon.co.jp/dp/B0B21FNLNH/?tag=taijp-22" target="_blank" rel="noopener" class="btn-product">SanDisk Extreme をAmazonで見る</a></p>
+              <p>つまり「高いUHS-IIカードを買えば必ず速くなる」わけではない。カメラがUHS-IIに対応していることが前提条件。まずそこを確認してほしい。</p>
+            </section>
+            <section class="pv-panel" id="sec-3">
+              <h2 id="gigastone"><span class="h2-no">01</span>Gigastone 4K Camera Pro｜とにかく安く256GBを確保する1枚</h2>
+              <p>「とにかく256GBを安く手に入れたい」という人の選択肢。読込100MB/sというスペックは最速ではないが、フルHD・4K動画・RAWの連写程度なら普通に動く。UHS-I機なら実用上の不満は出にくい。</p>
 
-            <h2 id="lexar"><span class="h2-no">03</span>Lexar Professional 1667x｜個人的に実際に使っている、総合ベスト</h2>
+              <p>Gigastoneはアメリカのブランドで、5年保証＋データ復旧サービス付きというのは正直この価格帯では頑張っている。ただし書き込み速度の公称値が明示されていない点はモヤつく。連写ヘビーユーザーには向かない。</p>
 
-            <p>正直に言う。これが今のところ「最強のコスパ」だと思っている。UHS-II V60という規格で、読込250MB/s。同等スペックのProGrade DigitalやSony TOUGH、Lexarの上位モデルと比べると、価格は半分以下になることもある。</p>
+              <p class="fit-line">→ <strong>UHS-I機で、とにかく256GBを安く確保したい人</strong>に。</p>
 
-            <p>EOS R6 Mark IIIでこれを使い始めてから、撮影後のプレビュー表示が明らかに速くなった。40コマ/秒連写のあと、カードへの書き込みを待つ時間が肌感覚で半分以下。「UHS-IからUHS-IIへの乗り換えは体感できる」と書いたレビューをよく見かけるが、これは本当にそうだ。</p>
-
-            <p>V60というビデオクラスは、最低書き込み速度60MB/sを保証している。4K60fps All-Intraのような高ビットレート動画でも、書き込みエラーが出にくい。UHS-II対応カメラを持っているなら、価格差を払ってこれを選ぶ理由は十分にある。</p>
-
-            <p class="fit-line">→ <strong>UHS-II対応カメラで、コスパ最優先の人</strong>に。</p>
-
-            <div class="pros-cons">
-              <div class="pc-box pros">
-                <p class="pc-title">良かった点</p>
-                <ul>
-                  <li>UHS-II V60の中でダントツのコスパ——同規格の高級品の半額以下で買える</li>
-                  <li>読込250MB/sで、PC転送時間も実感レベルで短縮できる</li>
-                  <li>UHS-I機でも後方互換で動作する（速度はUHS-Iに準じる）</li>
-                  <li>無期限保証。Lexarのサポート体制は現時点で問題なし</li>
-                  <li>1667xという数字通りの安定した読み出しを感じている</li>
-                </ul>
+              <div class="pros-cons">
+                <div class="pc-box pros">
+                  <p class="pc-title">良かった点</p>
+                  <ul>
+                    <li>この価格帯で256GBが確保できる</li>
+                    <li>5年保証＋データ復旧サービス付き</li>
+                    <li>UHS-I機なら日常撮影は問題なし</li>
+                  </ul>
+                </div>
+                <div class="pc-box cons">
+                  <p class="pc-title">気になった点</p>
+                  <ul>
+                    <li>書き込み速度の公称値が不明——高速連写には不安が残る</li>
+                    <li>ブランドの認知度が低く、長期信頼性が未知数</li>
+                    <li>UHS-IIカメラで使っても速度向上はない</li>
+                  </ul>
+                </div>
               </div>
-              <div class="pc-box cons">
-                <p class="pc-title">気になった点</p>
-                <ul>
-                  <li>UHS-II対応カメラでないと、速度のメリットを享受できない</li>
-                  <li>防水・防塵の記載がない。野外での取り扱いは慎重に</li>
-                  <li>「Original Lexar」と表記されたAmazon出品は並行輸入品の可能性あり。国内正規品を確認してから買うこと</li>
-                </ul>
+
+              <p class="product-cta"><a href="https://www.amazon.co.jp/dp/B093BRY83H/?tag=taijp-22" target="_blank" rel="noopener" class="btn-product">Gigastone 4K Camera Pro をAmazonで見る</a></p>
+            </section>
+            <section class="pv-panel" id="sec-4">
+              <h2 id="sandisk"><span class="h2-no">02</span>SanDisk Extreme｜UHS-Iの「定番」を素直に選ぶなら</h2>
+              <p>SDカードの「定番」と言えばこれ、というブランド力がある。UHS-I機を使っているなら、素直にこれを買っておけばまず間違いない。読込180MB/s・書込130MB/sという数字は、UHS-Iカードの中ではトップクラスだ。</p>
+
+              <p>防水・耐衝撃・耐X線と環境耐性も申し分ない。無期限保証も安心材料。「初めてちゃんとしたSDカードを買う」なら、個人的にはGigastoneよりこちらを勧める。価格差は数百円から千円程度のはずで、その差を払う価値はある。</p>
+
+              <p class="fit-line">→ <strong>カメラがUHS-I対応のみで、信頼性重視の人</strong>に。</p>
+
+              <div class="pros-cons">
+                <div class="pc-box pros">
+                  <p class="pc-title">良かった点</p>
+                  <ul>
+                    <li>書込130MB/sはUHS-I最速クラス——連写後のバッファ解放が速い</li>
+                    <li>防水・耐衝撃・無期限保証で信頼性が高い</li>
+                    <li>世界中で使われている実績。サポートも安心</li>
+                  </ul>
+                </div>
+                <div class="pc-box cons">
+                  <p class="pc-title">気になった点</p>
+                  <ul>
+                    <li>UHS-II対応カメラを持っているなら、Lexarに乗り換えた方が費用対効果が高い</li>
+                    <li>読込180MB/sはQuickFlow Technology使用時の値で、対応リーダーが必要</li>
+                  </ul>
+                </div>
               </div>
-            </div>
 
-            <p class="product-cta"><a href="https://www.amazon.co.jp/dp/B07P8S8SQM/?tag=taijp-22" target="_blank" rel="noopener" class="btn-product primary">Lexar Professional 1667x をAmazonで見る</a></p>
+              <p class="product-cta"><a href="https://www.amazon.co.jp/dp/B0B21FNLNH/?tag=taijp-22" target="_blank" rel="noopener" class="btn-product">SanDisk Extreme をAmazonで見る</a></p>
+            </section>
+            <section class="pv-panel" id="sec-5">
+              <h2 id="lexar"><span class="h2-no">03</span>Lexar Professional 1667x｜個人的に実際に使っている、総合ベスト</h2>
+              <p>正直に言う。これが今のところ「最強のコスパ」だと思っている。UHS-II V60という規格で、読込250MB/s。同等スペックのProGrade DigitalやSony TOUGH、Lexarの上位モデルと比べると、価格は半分以下になることもある。</p>
 
-            <h2 id="elecom"><span class="h2-no">04</span>ELECOM UHS-II V60｜スペック最上位、防水・データ復旧で安心を買う</h2>
+              <p>EOS R6 Mark IIIでこれを使い始めてから、撮影後のプレビュー表示が明らかに速くなった。40コマ/秒連写のあと、カードへの書き込みを待つ時間が肌感覚で半分以下。「UHS-IからUHS-IIへの乗り換えは体感できる」と書いたレビューをよく見かけるが、これは本当にそうだ。</p>
 
-            <p>4枚の中でスペックだけ見れば最上位。読込280MB/s・書込150MB/sはLexarの1667xを上回る。加えてIPX7防水＋データ復旧サービス付きというのは、現場での安心感が違う。雨の中や海辺での撮影が多い人には刺さる。</p>
+              <p>V60というビデオクラスは、最低書き込み速度60MB/sを保証している。4K60fps All-Intraのような高ビットレート動画でも、書き込みエラーが出にくい。UHS-II対応カメラを持っているなら、価格差を払ってこれを選ぶ理由は十分にある。</p>
 
-            <p>ELECOMというブランドはPCアクセサリーの老舗で、国内サポートが充実している。修理や問い合わせ先が日本語で完結するのは、細かいようで使い続けていると意外と助かる。</p>
+              <p class="fit-line">→ <strong>UHS-II対応カメラで、コスパ最優先の人</strong>に。</p>
 
-            <p>ただし価格はLexarより高め。書き込み速度が30MB/s速くなったことで、撮影体験が大きく変わるかというと、正直「誤差に近い」というのが本音だ。その価格差を払う理由が「防水が欲しい」「データ復旧サービスがないと不安」という人向け。</p>
-
-            <p class="fit-line">→ <strong>UHS-II対応で、防水やデータ復旧サービスも欲しい人</strong>に。</p>
-
-            <div class="pros-cons">
-              <div class="pc-box pros">
-                <p class="pc-title">良かった点</p>
-                <ul>
-                  <li>4枚中スペック最上位——書込150MB/sはV60では相当速い</li>
-                  <li>IPX7防水＋データ復旧サービスで現場トラブルへの備えが厚い</li>
-                  <li>国内ブランドで日本語サポートが充実</li>
-                </ul>
+              <div class="pros-cons">
+                <div class="pc-box pros">
+                  <p class="pc-title">良かった点</p>
+                  <ul>
+                    <li>UHS-II V60の中でダントツのコスパ——同規格の高級品の半額以下で買える</li>
+                    <li>読込250MB/sで、PC転送時間も実感レベルで短縮できる</li>
+                    <li>UHS-I機でも後方互換で動作する（速度はUHS-Iに準じる）</li>
+                    <li>無期限保証。Lexarのサポート体制は現時点で問題なし</li>
+                    <li>1667xという数字通りの安定した読み出しを感じている</li>
+                  </ul>
+                </div>
+                <div class="pc-box cons">
+                  <p class="pc-title">気になった点</p>
+                  <ul>
+                    <li>UHS-II対応カメラでないと、速度のメリットを享受できない</li>
+                    <li>防水・防塵の記載がない。野外での取り扱いは慎重に</li>
+                    <li>「Original Lexar」と表記されたAmazon出品は並行輸入品の可能性あり。国内正規品を確認してから買うこと</li>
+                  </ul>
+                </div>
               </div>
-              <div class="pc-box cons">
-                <p class="pc-title">気になった点</p>
-                <ul>
-                  <li>Lexarとのスペック差に対して価格差が大きい——コスパ重視ならLexarで十分</li>
-                  <li>保証が3年とLexarの無期限より短い</li>
-                  <li>防水・データ復旧が必要なければオーバースペックになりやすい</li>
-                </ul>
+
+              <p class="product-cta"><a href="https://www.amazon.co.jp/dp/B07P8S8SQM/?tag=taijp-22" target="_blank" rel="noopener" class="btn-product primary">Lexar Professional 1667x をAmazonで見る</a></p>
+            </section>
+            <section class="pv-panel" id="sec-6">
+              <h2 id="elecom"><span class="h2-no">04</span>ELECOM UHS-II V60｜スペック最上位、防水・データ復旧で安心を買う</h2>
+              <p>4枚の中でスペックだけ見れば最上位。読込280MB/s・書込150MB/sはLexarの1667xを上回る。加えてIPX7防水＋データ復旧サービス付きというのは、現場での安心感が違う。雨の中や海辺での撮影が多い人には刺さる。</p>
+
+              <p>ELECOMというブランドはPCアクセサリーの老舗で、国内サポートが充実している。修理や問い合わせ先が日本語で完結するのは、細かいようで使い続けていると意外と助かる。</p>
+
+              <p>ただし価格はLexarより高め。書き込み速度が30MB/s速くなったことで、撮影体験が大きく変わるかというと、正直「誤差に近い」というのが本音だ。その価格差を払う理由が「防水が欲しい」「データ復旧サービスがないと不安」という人向け。</p>
+
+              <p class="fit-line">→ <strong>UHS-II対応で、防水やデータ復旧サービスも欲しい人</strong>に。</p>
+
+              <div class="pros-cons">
+                <div class="pc-box pros">
+                  <p class="pc-title">良かった点</p>
+                  <ul>
+                    <li>4枚中スペック最上位——書込150MB/sはV60では相当速い</li>
+                    <li>IPX7防水＋データ復旧サービスで現場トラブルへの備えが厚い</li>
+                    <li>国内ブランドで日本語サポートが充実</li>
+                  </ul>
+                </div>
+                <div class="pc-box cons">
+                  <p class="pc-title">気になった点</p>
+                  <ul>
+                    <li>Lexarとのスペック差に対して価格差が大きい——コスパ重視ならLexarで十分</li>
+                    <li>保証が3年とLexarの無期限より短い</li>
+                    <li>防水・データ復旧が必要なければオーバースペックになりやすい</li>
+                  </ul>
+                </div>
               </div>
-            </div>
 
-            <p class="product-cta"><a href="https://www.amazon.co.jp/dp/B0BWHR28J9/?tag=taijp-22" target="_blank" rel="noopener" class="btn-product">ELECOM UHS-II V60 をAmazonで見る</a></p>
+              <p class="product-cta"><a href="https://www.amazon.co.jp/dp/B0BWHR28J9/?tag=taijp-22" target="_blank" rel="noopener" class="btn-product">ELECOM UHS-II V60 をAmazonで見る</a></p>
 
-            <p>カメラがUHS-IIに対応しているかどうか——それだけ確認すれば、選択肢は自然と絞れる。EOS R6 Mark IIIなら迷わずUHS-IIを選んでほしい。体感が違う。</p>
-
+              <p>カメラがUHS-IIに対応しているかどうか——それだけ確認すれば、選択肢は自然と絞れる。EOS R6 Mark IIIなら迷わずUHS-IIを選んでほしい。体感が違う。</p>
+            </section>
           </div>
         </article>
 
         <!-- サイドバー -->
-        <aside class="sidebar">
+        <aside class="sidebar" id="pv-summary">
 
           <div class="sidebar-card">
             <h3>目次</h3>
@@ -665,5 +675,6 @@
   </footer>
 
   <script src="../js/main.js"></script>
+  <script src="../js/article-v2.js" defer></script>
 </body>
 </html>

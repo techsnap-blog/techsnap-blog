@@ -1,0 +1,107 @@
+/* TechSnap 記事ページ v2（2026-12-07）
+   scripts/article-v2-layout.mjs が組み替えた記事（.pv-wrap[data-layout="v2"]）専用。記事内 <style> の後に読む。
+   ねらい（otokukobako.com の記事ページから取り込んだ6点）:
+     最初の画面で「画像・見出し・参考価格・スコア・購入ボタン」がそろう2段組み／章へ飛べる目次バー／
+     長所と短所の左右並び／仕様のグループカード／章ごとのカード／本文の行間 1.7。
+   色・角丸・影は style.css の :root トークンだけを使う（§3.3・§18.1.8）。動きは色と背景の変化のみ。 */
+
+/* ---- 枠：サイドバーの2段組みをやめ、本文を1段に。サイドバーの中身は記事の後ろにカードで並べる ---- */
+.article-wrap.has-sidebar.pv-wrap { display: block; max-width: 1080px; }
+.pv-wrap > article { min-width: 0; }
+.pv-wrap .article-body { line-height: 1.7; }
+.pv-wrap .article-body p { margin-bottom: 16px; }
+
+/* ---- 1. 最初の画面：画像｜見出しと購入 ---- */
+.pv-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: start; margin: 8px 0 28px; }
+.pv-hero .product-img-wrap { margin-bottom: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); }
+.pv-hero .product-img-wrap img { padding: 20px; box-sizing: border-box; }
+.pv-hero .article-header { margin-bottom: 18px; }
+.pv-hero .article-header h1 { font-size: clamp(1.35rem, 2.6vw, 1.85rem); }
+
+.pv-buybox { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); padding: 20px 22px; }
+.pv-buybox-top { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
+.pv-price-box { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.pv-price-label { font-size: 0.75rem; color: var(--text-muted); letter-spacing: 0.04em; }
+.pv-price { font-size: 1.6rem; font-weight: 700; color: var(--text); line-height: 1.3; font-variant-numeric: tabular-nums; }
+.pv-price small { font-size: 0.9rem; font-weight: 600; margin-left: 2px; }
+.pv-price-note { font-size: 0.75rem; color: var(--text-muted); line-height: 1.6; }
+.pv-score { flex-shrink: 0; text-align: right; }
+.pv-score-num { font-size: 2.2rem; font-weight: 800; color: var(--text); line-height: 1; font-variant-numeric: tabular-nums; }
+.pv-score-unit { font-size: 0.85rem; color: var(--text-muted); margin-left: 3px; }
+.pv-score-label { display: block; font-size: 0.72rem; color: var(--text-muted); margin-top: 4px; }
+.pv-buybox .amazon-btn-wrap { margin: 16px 0 0; display: flex; flex-direction: column; gap: 10px; }
+.pv-buybox .amazon-btn, .pv-buybox .rakuten-btn { justify-content: center; width: 100%; box-sizing: border-box; margin: 0; }
+.pv-buybox .amazon-btn-wrap br { display: none; }
+
+/* ---- 2. 章へ飛べる目次バー（固定ヘッダー60pxの直下に貼り付く） ---- */
+.pv-tabs { position: sticky; top: 60px; z-index: 50; display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; margin: 0 0 24px; padding: 8px 0; background: var(--bg); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.pv-tabs::-webkit-scrollbar { display: none; }
+.pv-tabs a { flex-shrink: 0; font-size: 0.82rem; line-height: 1.4; color: var(--text-muted); padding: 7px 12px; border-radius: 99px; white-space: nowrap; transition: background-color 0.2s, color 0.2s; }
+.pv-tabs a:hover, .pv-tabs a.is-current { background: var(--bg3); color: var(--text); }
+.pv-tabs a:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.pv-wrap [id] { scroll-margin-top: 124px; }
+
+/* ---- 3. 章ごとのカード ---- */
+.pv-wrap .article-body .pv-panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px 32px; margin-bottom: 20px; }
+.pv-wrap .article-body .pv-panel > h2:first-child,
+.pv-wrap .article-body .pv-pc-col > h2:first-child { margin-top: 0; }
+.pv-wrap .article-body .pv-panel > :last-child,
+.pv-wrap .article-body .pv-panel > :last-child > :last-child { margin-bottom: 0; }
+.pv-wrap .article-body .pv-lead { background: transparent; border-color: transparent; padding: 0 2px; margin-bottom: 24px; }
+
+/* ---- 4. 長所と短所：左右に並べる（色は --green / --gold の薄い面だけ。原色は使わない） ---- */
+.pv-pc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+.pv-pc-col { border-radius: 12px; padding: 20px 22px; border: 1px solid var(--border); }
+.pv-pc-col.pros { background: color-mix(in srgb, var(--green) 7%, var(--surface)); }
+.pv-pc-col.cons { background: color-mix(in srgb, var(--gold) 8%, var(--surface)); }
+.pv-wrap .article-body .pv-pc-col h2 { font-size: 1.05rem; padding-left: 12px; margin-bottom: 14px; }
+.pv-wrap .article-body .pv-pc-col.pros h2 { border-left-color: var(--green); }
+.pv-wrap .article-body .pv-pc-col.cons h2 { border-left-color: var(--gold); }
+/* 囲み（callout）は列そのものが囲みなので、枠と見出しを外して中身だけ見せる */
+.pv-pc-col .callout { background: none; border: 0; padding: 0; margin: 0; border-radius: 0; }
+.pv-pc-col .callout-title { display: none; }
+.pv-pc-col .callout ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 14px; }
+.pv-pc-col .callout li { position: relative; padding-left: 26px; font-size: 0.92rem; line-height: 1.7; margin: 0; }
+.pv-pc-col .callout li::before { position: absolute; left: 0; top: 0.2em; width: 18px; height: 18px; border-radius: 50%; font-size: 0.8rem; font-weight: 700; line-height: 18px; text-align: center; color: var(--surface); }
+.pv-pc-col.pros .callout li::before { content: "+"; background: var(--green); }
+.pv-pc-col.cons .callout li::before { content: "−"; background: var(--gold); }
+/* 比較記事の .pros-cons も同じ色づかいに */
+.pv-wrap .pros-cons .pc-box.pros { background: color-mix(in srgb, var(--green) 7%, var(--surface)); }
+.pv-wrap .pros-cons .pc-box.cons { background: color-mix(in srgb, var(--gold) 8%, var(--surface)); }
+
+/* ---- 5. 仕様：グループごとの小さな表を2列に並べる ---- */
+.pv-specs { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: start; margin: 20px 0 8px; }
+.pv-specs.is-single { grid-template-columns: minmax(0, 1fr); }
+.pv-spec-group { border: 1px solid var(--border); border-radius: 12px; overflow: hidden; background: var(--surface); }
+.pv-wrap .article-body .pv-spec-group h3 { margin: 0; padding: 10px 14px; font-size: 0.85rem; background: var(--bg2); }
+.pv-spec-group .spec-table { margin: 0; }
+.pv-spec-group .spec-table tr:first-child th, .pv-spec-group .spec-table tr:first-child td { border-top: 0; }
+.pv-spec-group .spec-table th, .pv-spec-group .spec-table td { border-left: 0; border-right: 0; border-bottom: 0; }
+.pv-spec-group .spec-table th { width: 38%; white-space: normal; color: var(--text-muted); font-weight: 500; background: transparent; }
+
+/* ---- サイドバーの中身（スコア・向いている人・関連レビュー）は記事の後ろに横並び ---- */
+.pv-wrap > .sidebar { position: static; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; align-items: start; margin-top: 12px; }
+.pv-wrap > .sidebar .sidebar-card { margin: 0; }
+
+/* ---- スマホ・タブレット ---- */
+@media (max-width: 860px) {
+  .pv-hero { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+}
+@media (max-width: 640px) {
+  .pv-wrap .article-body .pv-panel:not(.pv-lead) { padding: 20px 16px; border-radius: 12px; }
+  .pv-pc, .pv-specs { grid-template-columns: minmax(0, 1fr); }
+  /* 長所と短所は「カードの中のカード」にすると文字の幅が狭くなるので、外側のカードを外す */
+  .pv-wrap .article-body .pv-pc-panel { padding: 0; background: none; border: 0; }
+  .pv-pc-col { padding: 18px 16px; }
+  .pv-buybox { padding: 16px; }
+  /* 価格と注記は1行を使い、スコアはその下に横並び */
+  .pv-buybox-top { flex-wrap: wrap; align-items: baseline; }
+  .pv-price-box { flex: 1 1 100%; }
+  .pv-score { text-align: left; display: flex; align-items: baseline; gap: 6px; }
+  .pv-score-num { font-size: 1.6rem; }
+  .pv-score-label { display: inline; margin: 0 0 0 4px; }
+  .pv-buybox .amazon-btn, .pv-buybox .rakuten-btn { padding-left: 12px; padding-right: 12px; gap: 6px; font-size: 0.95rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-tabs a { transition: none; }
+}

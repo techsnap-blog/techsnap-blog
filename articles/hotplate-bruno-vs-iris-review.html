@@ -240,6 +240,7 @@
   </style>
   <link rel="icon" href="/techsnap-blog/images/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/techsnap-blog/images/icon.svg">
+  <link rel="stylesheet" href="../css/article-v2.css">
 </head>
 <body>
 
@@ -266,7 +267,7 @@
 
   <main>
     <div class="container">
-      <div class="article-wrap has-sidebar">
+      <div class="article-wrap has-sidebar pv-wrap" data-layout="v2">
 
         <article>
           <div class="breadcrumb">
@@ -288,209 +289,218 @@
             <figure><img src="../images/iris.jpg" alt="アイリスオーヤマ 網焼き風ホットプレート IHA-A30"></figure>
           </div>
 
+          <nav class="pv-tabs" aria-label="この記事の目次">
+            <a href="#sec-1">この2台、何が違うのか</a>
+            <a href="#sec-2">アイリスオーヤマが「得」な理由</a>
+            <a href="#sec-3">それでも、BRUNOを推す理由</a>
+            <a href="#sec-4">BRUNO BOE021</a>
+            <a href="#sec-5">アイリスオーヤマ IHA-A30</a>
+            <a href="#sec-6">結論：どちらを選ぶべきか</a>
+            <a href="#pv-summary">スコア・関連記事</a>
+          </nav>
           <div class="article-body">
+            <section class="pv-panel pv-lead">
+              <p>先に言っておく。スペックだけ見るならアイリスが勝つ。でも私はBRUNOを推す。</p>
 
-            <p>先に言っておく。スペックだけ見るならアイリスが勝つ。でも私はBRUNOを推す。</p>
-
-            <div class="verdict-box">
-              <p class="verdict-label">この記事の結論</p>
-              <ul class="verdict-list">
-                <li>
-                  <span class="v-for">食卓の雰囲気にこだわりたい人、毎週出して使いたい人</span>
-                  <span class="v-name"><a href="#bruno">BRUNO BOE021</a><span class="v-best">推し</span>
-                    <span class="v-spec">2〜3人向け・カラー7色・オプション豊富 — ¥12,100</span>
-                  </span>
-                </li>
-                <li>
-                  <span class="v-for">4人以上の家族で使う人、コスパ最優先の人</span>
-                  <span class="v-name"><a href="#iris">アイリスオーヤマ IHA-A30</a>
-                    <span class="v-spec">網焼き風プレート標準付属・3〜4人向け — ¥9,000〜</span>
-                  </span>
-                </li>
-              </ul>
-            </div>
-
-            <h2>この2台、何が違うのか</h2>
-
-            <p>ホットプレートを買おうとして、この2台が候補に上がった人は多いと思う。価格帯が違う。サイズが違う。コンセプトが全然違う。なのに「どっちにしようか」と迷う。</p>
-            <p>BRUNOはA4サイズのコンパクトなテーブルホットプレート。2〜3人向け。12,100円。アイリスオーヤマは家族4人でも使える標準サイズ。網焼き風プレートが最大の特徴。9,000円前後。</p>
-            <p>価格は2倍以上差がある。その差の意味を、正直に書く。</p>
-
-            <div class="compare-grid">
-              <div class="compare-card pick">
-                <p class="role">推しの1台</p>
-                <img src="../images/bruno.jpg" alt="BRUNO コンパクトホットプレート BOE021">
-                <p class="name">BRUNO BOE021</p>
-                <p class="price">¥12,100</p>
-                <ul class="mini-specs">
-                  <li>2〜3人向けのコンパクトサイズ</li>
-                  <li>マグネット式コード・カラー7色</li>
-                  <li>オプション展開が豊富</li>
-                </ul>
-                <a href="#bruno" class="jump">詳細へ ↓</a>
-              </div>
-              <div class="compare-card">
-                <p class="role">コスパ重視なら</p>
-                <img src="../images/iris.jpg" alt="アイリスオーヤマ 網焼き風ホットプレート IHA-A30">
-                <p class="name">アイリス IHA-A30</p>
-                <p class="price">¥9,000〜</p>
-                <ul class="mini-specs">
-                  <li>3〜4人向けファミリーサイズ</li>
-                  <li>網焼き風プレート標準付属</li>
-                  <li>3枚で3台中もっとも安い</li>
-                </ul>
-                <a href="#iris" class="jump">詳細へ ↓</a>
-              </div>
-            </div>
-
-            <div class="compare-table-wrap">
-              <table class="compare-table">
-                <thead>
-                  <tr>
-                    <th>項目</th>
-                    <th>BRUNO BOE021<span class="th-best">推し</span></th>
-                    <th>アイリス IHA-A30</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th>参考価格</th>
-                    <td class="is-compact" data-label="BRUNO BOE021">¥12,100</td>
-                    <td class="is-compact" data-label="アイリス IHA-A30"><span class="best">¥9,000〜</span></td>
-                  </tr>
-                  <tr>
-                    <th>サイズ（使用時）</th>
-                    <td data-label="BRUNO BOE021">W375×D235×H140mm</td>
-                    <td data-label="アイリス IHA-A30">W484×D341×H80mm</td>
-                  </tr>
-                  <tr>
-                    <th>消費電力</th>
-                    <td class="is-compact" data-label="BRUNO BOE021">1200W</td>
-                    <td class="is-compact" data-label="アイリス IHA-A30">1300W</td>
-                  </tr>
-                  <tr>
-                    <th>対象人数</th>
-                    <td class="is-compact" data-label="BRUNO BOE021">2〜3人</td>
-                    <td class="is-compact" data-label="アイリス IHA-A30">3〜4人</td>
-                  </tr>
-                  <tr>
-                    <th>付属プレート</th>
-                    <td data-label="BRUNO BOE021">平面・たこ焼き（2枚）</td>
-                    <td data-label="アイリス IHA-A30"><span class="best">平面・焼肉・たこ焼き（3枚）</span></td>
-                  </tr>
-                  <tr>
-                    <th>網焼き風プレート</th>
-                    <td class="is-compact" data-label="BRUNO BOE021">別売りオプション</td>
-                    <td class="is-compact" data-label="アイリス IHA-A30"><span class="best">標準付属</span></td>
-                  </tr>
-                  <tr>
-                    <th>温度調節</th>
-                    <td data-label="BRUNO BOE021">無段階（最大250℃）</td>
-                    <td class="is-compact" data-label="アイリス IHA-A30">保温〜約250℃</td>
-                  </tr>
-                  <tr>
-                    <th>コード</th>
-                    <td data-label="BRUNO BOE021"><span class="best">マグネット式（引っかかり安全）</span></td>
-                    <td class="is-compact" data-label="アイリス IHA-A30">通常コード</td>
-                  </tr>
-                  <tr>
-                    <th>重量</th>
-                    <td class="is-compact" data-label="BRUNO BOE021"><span class="best">約2.3kg</span></td>
-                    <td data-label="アイリス IHA-A30">約6.5kg（付属品含む）</td>
-                  </tr>
-                  <tr>
-                    <th>カラー展開</th>
-                    <td class="is-compact" data-label="BRUNO BOE021"><span class="best">7色</span></td>
-                    <td class="is-compact" data-label="アイリス IHA-A30">ブラック</td>
-                  </tr>
-                  <tr>
-                    <th>拡張オプション</th>
-                    <td data-label="BRUNO BOE021"><span class="best">豊富（グリル・鍋・セラミック等）</span></td>
-                    <td class="is-compact" data-label="アイリス IHA-A30">なし</td>
-                  </tr>
-                  <tr>
-                    <th>総合スコア</th>
-                    <td class="is-compact" data-label="BRUNO BOE021">9.0 / 10</td>
-                    <td class="is-compact" data-label="アイリス IHA-A30"><span class="best">9.5 / 10</span></td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p class="table-note">太字は各項目で数値・仕様がより優れる方。総合スコアは機能コスパ評価のためアイリスが上回るが、記事の推しはBRUNO——理由は次の項で述べる。「—」は執筆時点で公式情報を確認できなかった項目。価格は変動するため購入前に必ず最新価格を確認してほしい。</p>
-
-            <h2>アイリスオーヤマが「得」な理由</h2>
-
-            <p>正直に言う。機能コスパだけ見ればアイリスが勝つ。</p>
-            <p>BRUNOには標準付属していない網焼き風（焼肉）プレートが最初からついてくる。しかも平面・焼肉・たこ焼きの3枚セット。焼肉プレートは穴あき設計で、余分な油が水受け皿に落ちる仕組みだ。室内焼肉の煙とニオイを軽減するというのは、使ってみると実際に効果がある。</p>
-            <p>サイズも3〜4人向けでファミリー使用に対応しており、価格は9,000円前後。「ホットプレートとしての実用性」を純粋に追求したモデルだ。</p>
-
-            <h2>それでも、BRUNOを推す理由</h2>
-
-            <p>「かわいいは正義」という言葉は、軽く聞こえるかもしれない。でも食卓に置いた瞬間の気持ちの違いは、侮れない。</p>
-            <p>BRUNOはテーブルウエアとして設計されている。鋳物ホーローをイメージしたボディ、金色のノブ、洗練されたカラー展開——これが食卓に出ると、それだけで食事の雰囲気が変わる。収納しても絵になる。インスタに撮っても絵になる。</p>
-            <p>マグネット式コードも地味に大切だ。子どもが引っかけても外れるだけで倒れない。熱いプレートを引きずるリスクがない。安全性という実用的な優位点でもある。</p>
-            <p>そしてオプション展開の豊富さ。別売りでグリルプレート・セラミックコート鍋・たこ焼きプレートなどが揃っており、用途が広がる。「買い増し」ができるプラットフォームとしての完成度が高い。長く使い続けることを前提に設計されている。</p>
-            <p>個人的に使っていて感じるのは、「出しっぱなしでも気にならない」という感覚だ。アイリスオーヤマは調理が終わったら片付けたい。BRUNOはテーブルの上に置いておいても違和感がない。この差は、毎日の使い頻度に影響する。</p>
-
-            <h2 id="bruno"><span class="h2-no">01</span>BRUNO BOE021｜食卓の雰囲気ごと選ぶ、推しの1台</h2>
-
-            <p class="fit-line">→ <strong>食卓の雰囲気にこだわりたい人、1〜3人世帯でコンパクトに使いたい人</strong>に。</p>
-
-            <div class="pros-cons">
-              <div class="pc-box pros">
-                <p class="pc-title">良かった点</p>
-                <ul>
-                  <li><strong>テーブルウエアとして設計された佇まい。</strong>鋳物ホーローをイメージしたボディ、金色のノブ、洗練されたカラー展開（7色）で、食卓に出るだけで雰囲気が変わる。収納しても絵になる。</li>
-                  <li><strong>マグネット式コードで安全性が高い。</strong>子どもが引っかけても外れるだけで倒れない。熱いプレートを引きずるリスクがない。</li>
-                  <li><strong>グリル・鍋・セラミックコートなどオプションが豊富。</strong>「買い増し」しながら長く使えるプラットフォームとしての完成度が高い。</li>
-                  <li><strong>本体約2.3kgと軽く</strong>、出しっぱなしにしても気にならない。</li>
+              <div class="verdict-box">
+                <p class="verdict-label">この記事の結論</p>
+                <ul class="verdict-list">
+                  <li>
+                    <span class="v-for">食卓の雰囲気にこだわりたい人、毎週出して使いたい人</span>
+                    <span class="v-name"><a href="#bruno">BRUNO BOE021</a><span class="v-best">推し</span>
+                      <span class="v-spec">2〜3人向け・カラー7色・オプション豊富 — ¥12,100</span>
+                    </span>
+                  </li>
+                  <li>
+                    <span class="v-for">4人以上の家族で使う人、コスパ最優先の人</span>
+                    <span class="v-name"><a href="#iris">アイリスオーヤマ IHA-A30</a>
+                      <span class="v-spec">網焼き風プレート標準付属・3〜4人向け — ¥9,000〜</span>
+                    </span>
+                  </li>
                 </ul>
               </div>
-              <div class="pc-box cons">
-                <p class="pc-title">気になった点</p>
-                <ul>
-                  <li><strong>網焼き風（穴あき）プレートは標準付属せず別売りオプション。</strong>室内焼肉を頻繁にするなら追加購入が前提になる。</li>
-                  <li><strong>対象人数は2〜3人まで。</strong>4人以上の食卓ではやや手狭に感じる場面がある。</li>
-                </ul>
+            </section>
+            <section class="pv-panel" id="sec-1">
+              <h2>この2台、何が違うのか</h2>
+              <p>ホットプレートを買おうとして、この2台が候補に上がった人は多いと思う。価格帯が違う。サイズが違う。コンセプトが全然違う。なのに「どっちにしようか」と迷う。</p>
+              <p>BRUNOはA4サイズのコンパクトなテーブルホットプレート。2〜3人向け。12,100円。アイリスオーヤマは家族4人でも使える標準サイズ。網焼き風プレートが最大の特徴。9,000円前後。</p>
+              <p>価格は2倍以上差がある。その差の意味を、正直に書く。</p>
+
+              <div class="compare-grid">
+                <div class="compare-card pick">
+                  <p class="role">推しの1台</p>
+                  <img src="../images/bruno.jpg" alt="BRUNO コンパクトホットプレート BOE021">
+                  <p class="name">BRUNO BOE021</p>
+                  <p class="price">¥12,100</p>
+                  <ul class="mini-specs">
+                    <li>2〜3人向けのコンパクトサイズ</li>
+                    <li>マグネット式コード・カラー7色</li>
+                    <li>オプション展開が豊富</li>
+                  </ul>
+                  <a href="#bruno" class="jump">詳細へ ↓</a>
+                </div>
+                <div class="compare-card">
+                  <p class="role">コスパ重視なら</p>
+                  <img src="../images/iris.jpg" alt="アイリスオーヤマ 網焼き風ホットプレート IHA-A30">
+                  <p class="name">アイリス IHA-A30</p>
+                  <p class="price">¥9,000〜</p>
+                  <ul class="mini-specs">
+                    <li>3〜4人向けファミリーサイズ</li>
+                    <li>網焼き風プレート標準付属</li>
+                    <li>3枚で3台中もっとも安い</li>
+                  </ul>
+                  <a href="#iris" class="jump">詳細へ ↓</a>
+                </div>
               </div>
-            </div>
 
-            <p class="product-cta"><a href="https://www.amazon.co.jp/dp/B0D1BT8VRT/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product primary">BRUNO BOE021をAmazonで見る</a></p>
-
-            <h2 id="iris"><span class="h2-no">02</span>アイリスオーヤマ IHA-A30｜実用性で選ぶファミリー向け</h2>
-
-            <p class="fit-line">→ <strong>4人以上の家族で使いたい人、室内焼肉の煙・ニオイを減らしたい人</strong>に。</p>
-
-            <div class="pros-cons">
-              <div class="pc-box pros">
-                <p class="pc-title">良かった点</p>
-                <ul>
-                  <li><strong>平面・焼肉・たこ焼きの3枚セットで、網焼き風プレートが標準付属。</strong>BRUNOでは別売りのプレートが最初から入っている。</li>
-                  <li><strong>焼肉プレートは穴あき設計で、余分な油が水受け皿に落ちる。</strong>室内焼肉の煙とニオイを軽減する効果が実際にある。</li>
-                  <li><strong>対象人数3〜4人でファミリー使用に対応し、価格も9,000円前後と3台中もっとも安い。</strong>「ホットプレートとしての実用性」を純粋に追求したモデルだ。</li>
-                </ul>
+              <div class="compare-table-wrap">
+                <table class="compare-table">
+                  <thead>
+                    <tr>
+                      <th>項目</th>
+                      <th>BRUNO BOE021<span class="th-best">推し</span></th>
+                      <th>アイリス IHA-A30</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th>参考価格</th>
+                      <td class="is-compact" data-label="BRUNO BOE021">¥12,100</td>
+                      <td class="is-compact" data-label="アイリス IHA-A30"><span class="best">¥9,000〜</span></td>
+                    </tr>
+                    <tr>
+                      <th>サイズ（使用時）</th>
+                      <td data-label="BRUNO BOE021">W375×D235×H140mm</td>
+                      <td data-label="アイリス IHA-A30">W484×D341×H80mm</td>
+                    </tr>
+                    <tr>
+                      <th>消費電力</th>
+                      <td class="is-compact" data-label="BRUNO BOE021">1200W</td>
+                      <td class="is-compact" data-label="アイリス IHA-A30">1300W</td>
+                    </tr>
+                    <tr>
+                      <th>対象人数</th>
+                      <td class="is-compact" data-label="BRUNO BOE021">2〜3人</td>
+                      <td class="is-compact" data-label="アイリス IHA-A30">3〜4人</td>
+                    </tr>
+                    <tr>
+                      <th>付属プレート</th>
+                      <td data-label="BRUNO BOE021">平面・たこ焼き（2枚）</td>
+                      <td data-label="アイリス IHA-A30"><span class="best">平面・焼肉・たこ焼き（3枚）</span></td>
+                    </tr>
+                    <tr>
+                      <th>網焼き風プレート</th>
+                      <td class="is-compact" data-label="BRUNO BOE021">別売りオプション</td>
+                      <td class="is-compact" data-label="アイリス IHA-A30"><span class="best">標準付属</span></td>
+                    </tr>
+                    <tr>
+                      <th>温度調節</th>
+                      <td data-label="BRUNO BOE021">無段階（最大250℃）</td>
+                      <td class="is-compact" data-label="アイリス IHA-A30">保温〜約250℃</td>
+                    </tr>
+                    <tr>
+                      <th>コード</th>
+                      <td data-label="BRUNO BOE021"><span class="best">マグネット式（引っかかり安全）</span></td>
+                      <td class="is-compact" data-label="アイリス IHA-A30">通常コード</td>
+                    </tr>
+                    <tr>
+                      <th>重量</th>
+                      <td class="is-compact" data-label="BRUNO BOE021"><span class="best">約2.3kg</span></td>
+                      <td data-label="アイリス IHA-A30">約6.5kg（付属品含む）</td>
+                    </tr>
+                    <tr>
+                      <th>カラー展開</th>
+                      <td class="is-compact" data-label="BRUNO BOE021"><span class="best">7色</span></td>
+                      <td class="is-compact" data-label="アイリス IHA-A30">ブラック</td>
+                    </tr>
+                    <tr>
+                      <th>拡張オプション</th>
+                      <td data-label="BRUNO BOE021"><span class="best">豊富（グリル・鍋・セラミック等）</span></td>
+                      <td class="is-compact" data-label="アイリス IHA-A30">なし</td>
+                    </tr>
+                    <tr>
+                      <th>総合スコア</th>
+                      <td class="is-compact" data-label="BRUNO BOE021">9.0 / 10</td>
+                      <td class="is-compact" data-label="アイリス IHA-A30"><span class="best">9.5 / 10</span></td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
-              <div class="pc-box cons">
-                <p class="pc-title">気になった点</p>
-                <ul>
-                  <li><strong>カラー展開はブラックのみで、拡張オプションもない。</strong>BRUNOのような「買い増し」の広がりはない。</li>
-                  <li><strong>重量は約6.5kg（付属品含む）とBRUNOよりかなり重い。</strong>コードも通常タイプで、マグネット式のような安全機構はない。</li>
-                </ul>
+              <p class="table-note">太字は各項目で数値・仕様がより優れる方。総合スコアは機能コスパ評価のためアイリスが上回るが、記事の推しはBRUNO——理由は次の項で述べる。「—」は執筆時点で公式情報を確認できなかった項目。価格は変動するため購入前に必ず最新価格を確認してほしい。</p>
+            </section>
+            <section class="pv-panel" id="sec-2">
+              <h2>アイリスオーヤマが「得」な理由</h2>
+              <p>正直に言う。機能コスパだけ見ればアイリスが勝つ。</p>
+              <p>BRUNOには標準付属していない網焼き風（焼肉）プレートが最初からついてくる。しかも平面・焼肉・たこ焼きの3枚セット。焼肉プレートは穴あき設計で、余分な油が水受け皿に落ちる仕組みだ。室内焼肉の煙とニオイを軽減するというのは、使ってみると実際に効果がある。</p>
+              <p>サイズも3〜4人向けでファミリー使用に対応しており、価格は9,000円前後。「ホットプレートとしての実用性」を純粋に追求したモデルだ。</p>
+            </section>
+            <section class="pv-panel" id="sec-3">
+              <h2>それでも、BRUNOを推す理由</h2>
+              <p>「かわいいは正義」という言葉は、軽く聞こえるかもしれない。でも食卓に置いた瞬間の気持ちの違いは、侮れない。</p>
+              <p>BRUNOはテーブルウエアとして設計されている。鋳物ホーローをイメージしたボディ、金色のノブ、洗練されたカラー展開——これが食卓に出ると、それだけで食事の雰囲気が変わる。収納しても絵になる。インスタに撮っても絵になる。</p>
+              <p>マグネット式コードも地味に大切だ。子どもが引っかけても外れるだけで倒れない。熱いプレートを引きずるリスクがない。安全性という実用的な優位点でもある。</p>
+              <p>そしてオプション展開の豊富さ。別売りでグリルプレート・セラミックコート鍋・たこ焼きプレートなどが揃っており、用途が広がる。「買い増し」ができるプラットフォームとしての完成度が高い。長く使い続けることを前提に設計されている。</p>
+              <p>個人的に使っていて感じるのは、「出しっぱなしでも気にならない」という感覚だ。アイリスオーヤマは調理が終わったら片付けたい。BRUNOはテーブルの上に置いておいても違和感がない。この差は、毎日の使い頻度に影響する。</p>
+            </section>
+            <section class="pv-panel" id="sec-4">
+              <h2 id="bruno"><span class="h2-no">01</span>BRUNO BOE021｜食卓の雰囲気ごと選ぶ、推しの1台</h2>
+              <p class="fit-line">→ <strong>食卓の雰囲気にこだわりたい人、1〜3人世帯でコンパクトに使いたい人</strong>に。</p>
+
+              <div class="pros-cons">
+                <div class="pc-box pros">
+                  <p class="pc-title">良かった点</p>
+                  <ul>
+                    <li><strong>テーブルウエアとして設計された佇まい。</strong>鋳物ホーローをイメージしたボディ、金色のノブ、洗練されたカラー展開（7色）で、食卓に出るだけで雰囲気が変わる。収納しても絵になる。</li>
+                    <li><strong>マグネット式コードで安全性が高い。</strong>子どもが引っかけても外れるだけで倒れない。熱いプレートを引きずるリスクがない。</li>
+                    <li><strong>グリル・鍋・セラミックコートなどオプションが豊富。</strong>「買い増し」しながら長く使えるプラットフォームとしての完成度が高い。</li>
+                    <li><strong>本体約2.3kgと軽く</strong>、出しっぱなしにしても気にならない。</li>
+                  </ul>
+                </div>
+                <div class="pc-box cons">
+                  <p class="pc-title">気になった点</p>
+                  <ul>
+                    <li><strong>網焼き風（穴あき）プレートは標準付属せず別売りオプション。</strong>室内焼肉を頻繁にするなら追加購入が前提になる。</li>
+                    <li><strong>対象人数は2〜3人まで。</strong>4人以上の食卓ではやや手狭に感じる場面がある。</li>
+                  </ul>
+                </div>
               </div>
-            </div>
 
-            <p class="product-cta"><a href="https://www.amazon.co.jp/dp/B0C6LTML97/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product">アイリスオーヤマ IHA-A30をAmazonで見る</a></p>
+              <p class="product-cta"><a href="https://www.amazon.co.jp/dp/B0D1BT8VRT/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product primary">BRUNO BOE021をAmazonで見る</a></p>
+            </section>
+            <section class="pv-panel" id="sec-5">
+              <h2 id="iris"><span class="h2-no">02</span>アイリスオーヤマ IHA-A30｜実用性で選ぶファミリー向け</h2>
+              <p class="fit-line">→ <strong>4人以上の家族で使いたい人、室内焼肉の煙・ニオイを減らしたい人</strong>に。</p>
 
-            <h2>結論：どちらを選ぶべきか</h2>
+              <div class="pros-cons">
+                <div class="pc-box pros">
+                  <p class="pc-title">良かった点</p>
+                  <ul>
+                    <li><strong>平面・焼肉・たこ焼きの3枚セットで、網焼き風プレートが標準付属。</strong>BRUNOでは別売りのプレートが最初から入っている。</li>
+                    <li><strong>焼肉プレートは穴あき設計で、余分な油が水受け皿に落ちる。</strong>室内焼肉の煙とニオイを軽減する効果が実際にある。</li>
+                    <li><strong>対象人数3〜4人でファミリー使用に対応し、価格も9,000円前後と3台中もっとも安い。</strong>「ホットプレートとしての実用性」を純粋に追求したモデルだ。</li>
+                  </ul>
+                </div>
+                <div class="pc-box cons">
+                  <p class="pc-title">気になった点</p>
+                  <ul>
+                    <li><strong>カラー展開はブラックのみで、拡張オプションもない。</strong>BRUNOのような「買い増し」の広がりはない。</li>
+                    <li><strong>重量は約6.5kg（付属品含む）とBRUNOよりかなり重い。</strong>コードも通常タイプで、マグネット式のような安全機構はない。</li>
+                  </ul>
+                </div>
+              </div>
 
-            <p>2台を使い比べた上でのシンプルな答えはこうだ——<strong>毎週出すならBRUNO。年数回の大人数焼肉ならアイリス。</strong></p>
-            <p>ホットプレートは「使う頻度」と「食卓の気分」に直接関係する家電だ。少し高くても、出すのが楽しみになるものを選ぶ方が、結果的に元を取れる。BRUNOがキッチンに並んでいると、なんとなく週末が楽しみになる。それは数字には出ない価値だが、毎日の生活には確実に影響している。</p>
-
+              <p class="product-cta"><a href="https://www.amazon.co.jp/dp/B0C6LTML97/?tag=taijp-22" target="_blank" rel="noopener sponsored" class="btn-product">アイリスオーヤマ IHA-A30をAmazonで見る</a></p>
+            </section>
+            <section class="pv-panel" id="sec-6">
+              <h2>結論：どちらを選ぶべきか</h2>
+              <p>2台を使い比べた上でのシンプルな答えはこうだ——<strong>毎週出すならBRUNO。年数回の大人数焼肉ならアイリス。</strong></p>
+              <p>ホットプレートは「使う頻度」と「食卓の気分」に直接関係する家電だ。少し高くても、出すのが楽しみになるものを選ぶ方が、結果的に元を取れる。BRUNOがキッチンに並んでいると、なんとなく週末が楽しみになる。それは数字には出ない価値だが、毎日の生活には確実に影響している。</p>
+            </section>
           </div>
         </article>
 
         <!-- サイドバー -->
-        <aside class="sidebar">
+        <aside class="sidebar" id="pv-summary">
 
           <div class="sidebar-card">
             <h3>総合スコア</h3>
@@ -549,5 +559,6 @@
   </footer>
 
   <script src="../js/main.js"></script>
+  <script src="../js/article-v2.js" defer></script>
 </body>
 </html>

@@ -247,6 +247,7 @@
   </style>
   <link rel="icon" href="/techsnap-blog/images/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/techsnap-blog/images/icon.svg">
+  <link rel="stylesheet" href="../css/article-v2.css">
 </head>
 <body>
 
@@ -273,7 +274,7 @@
 
   <main>
     <div class="container">
-      <div class="article-wrap has-sidebar">
+      <div class="article-wrap has-sidebar pv-wrap" data-layout="v2">
 
         <article>
           <div class="breadcrumb">
@@ -295,235 +296,247 @@
             <figure><img src="../images/apple-watch-series11.jpg" alt="Apple Watch Series 11 GPSモデル"></figure>
           </div>
 
+          <nav class="pv-tabs" aria-label="この記事の目次">
+            <a href="#sec-1">スペック徹底比較</a>
+            <a href="#sec-2">同じチップ、違う財布へのダメージ</a>
+            <a href="#sec-3">学生の生活に、その差はどう当たるか</a>
+            <a href="#sec-4">2万2000円は「今すぐ使う機能」に払うか「保険」に払うか</a>
+            <a href="#sec-5">Apple Watch SE 3</a>
+            <a href="#sec-6">Apple Watch Series 11</a>
+            <a href="#sec-7">どちらを選ぶべきか</a>
+            <a href="#pv-summary">スコア・関連記事</a>
+          </nav>
           <div class="article-body">
+            <section class="pv-panel pv-lead">
+              <p>後輩に「どっち買えばいいですか」と聞かれて、即答できなかった。バイト代3ヶ月分か、1ヶ月半か。同じS10チップを積んでいるのに、この価格差は何に化けているのか。学生の財布に合わせて、正直に線を引く。</p>
 
-            <p>後輩に「どっち買えばいいですか」と聞かれて、即答できなかった。バイト代3ヶ月分か、1ヶ月半か。同じS10チップを積んでいるのに、この価格差は何に化けているのか。学生の財布に合わせて、正直に線を引く。</p>
-
-            <div class="verdict-box">
-              <p class="verdict-label">この記事の結論</p>
-              <ul class="verdict-list">
-                <li>
-                  <span class="v-for">初めてのApple Watchで、予算重視の人</span>
-                  <span class="v-name"><a href="#se3">Apple Watch SE 3</a><span class="v-best">BEST</span>
-                    <span class="v-spec">通知・Suica・運動記録が中心なら十分 — ¥42,800〜</span>
-                  </span>
-                </li>
-                <li>
-                  <span class="v-for">体調管理・バッテリー持ちを最優先したい人</span>
-                  <span class="v-name"><a href="#series11">Apple Watch Series 11</a>
-                    <span class="v-spec">心電図・血中酸素・高血圧通知に対応 — ¥64,800〜</span>
-                  </span>
-                </li>
-              </ul>
-            </div>
-
-            <h2>スペック徹底比較</h2>
-
-            <div class="compare-grid">
-              <div class="compare-card pick">
-                <p class="role">学生に推し</p>
-                <img src="../images/apple-watch-se3.jpg" alt="Apple Watch SE 3 ミッドナイト">
-                <p class="name">Apple Watch SE 3</p>
-                <p class="price">¥42,800〜</p>
-                <ul class="mini-specs">
-                  <li>S10チップ</li>
-                  <li>常時表示OLED（Ion-X）</li>
-                  <li>バッテリー最大18時間</li>
-                </ul>
-                <a href="#se3" class="jump">詳細へ ↓</a>
-              </div>
-              <div class="compare-card">
-                <p class="role">健康機能を重視</p>
-                <img src="../images/apple-watch-series11.jpg" alt="Apple Watch Series 11">
-                <p class="name">Apple Watch Series 11</p>
-                <p class="price">¥64,800〜</p>
-                <ul class="mini-specs">
-                  <li>心電図・血中酸素対応</li>
-                  <li>LTPO3常時表示OLED</li>
-                  <li>バッテリー最大24時間</li>
-                </ul>
-                <a href="#series11" class="jump">詳細へ ↓</a>
-              </div>
-            </div>
-
-            <div class="compare-table-wrap">
-              <table class="compare-table">
-                <thead>
-                  <tr>
-                    <th>項目</th>
-                    <th>SE 3<span class="th-best">BEST</span></th>
-                    <th>Series 11</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th>参考価格</th>
-                    <td class="is-compact" data-label="SE 3"><span class="best">¥42,800〜</span></td>
-                    <td class="is-compact" data-label="Series 11">¥64,800〜</td>
-                  </tr>
-                  <tr>
-                    <th>チップ</th>
-                    <td class="is-compact" data-label="SE 3">S10</td>
-                    <td class="is-compact" data-label="Series 11">S10</td>
-                  </tr>
-                  <tr>
-                    <th>ディスプレイ</th>
-                    <td data-label="SE 3">常時表示OLED（Ion-X）</td>
-                    <td data-label="Series 11">LTPO3常時表示OLED・耐擦傷性2倍のIon-X</td>
-                  </tr>
-                  <tr>
-                    <th>心電図アプリ</th>
-                    <td class="is-compact" data-label="SE 3">—</td>
-                    <td class="is-compact" data-label="Series 11">対応</td>
-                  </tr>
-                  <tr>
-                    <th>血中酸素</th>
-                    <td class="is-compact" data-label="SE 3">—</td>
-                    <td class="is-compact" data-label="Series 11">対応</td>
-                  </tr>
-                  <tr>
-                    <th>高血圧パターン通知</th>
-                    <td class="is-compact" data-label="SE 3">—</td>
-                    <td class="is-compact" data-label="Series 11">対応（新機能）</td>
-                  </tr>
-                  <tr>
-                    <th>睡眠時無呼吸通知</th>
-                    <td class="is-compact" data-label="SE 3">対応</td>
-                    <td class="is-compact" data-label="Series 11">対応</td>
-                  </tr>
-                  <tr>
-                    <th>皮膚温センサー</th>
-                    <td class="is-compact" data-label="SE 3">対応</td>
-                    <td class="is-compact" data-label="Series 11">対応</td>
-                  </tr>
-                  <tr>
-                    <th>ダブルタップ操作</th>
-                    <td class="is-compact" data-label="SE 3">対応</td>
-                    <td class="is-compact" data-label="Series 11">対応</td>
-                  </tr>
-                  <tr>
-                    <th>バッテリー（通常）</th>
-                    <td class="is-compact" data-label="SE 3">最大18時間</td>
-                    <td class="is-compact" data-label="Series 11"><span class="best">最大24時間</span></td>
-                  </tr>
-                  <tr>
-                    <th>バッテリー（低電力）</th>
-                    <td class="is-compact" data-label="SE 3">最大32時間</td>
-                    <td class="is-compact" data-label="Series 11"><span class="best">最大38時間</span></td>
-                  </tr>
-                  <tr>
-                    <th>高速充電</th>
-                    <td data-label="SE 3">15分で最大8時間分</td>
-                    <td data-label="Series 11">15分で最大8時間分</td>
-                  </tr>
-                  <tr>
-                    <th>ケースサイズ</th>
-                    <td data-label="SE 3">40mm／44mm（アルミ）</td>
-                    <td data-label="Series 11">42mm／46mm（アルミ・チタニウム）</td>
-                  </tr>
-                  <tr>
-                    <th>耐水性能</th>
-                    <td data-label="SE 3">IPX8・50m耐水</td>
-                    <td data-label="Series 11">IPX6X・50m耐水</td>
-                  </tr>
-                  <tr>
-                    <th>総合スコア</th>
-                    <td class="is-compact" data-label="SE 3"><span class="best">9.3 / 10</span></td>
-                    <td class="is-compact" data-label="Series 11">8.8 / 10</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p class="table-note">太字は2モデルの中でもっとも優れる値。「—」は執筆時点で確認できなかった、あるいは非搭載の項目。価格は変動するため購入前に必ず最新価格を確認してほしい。</p>
-
-            <h2>同じチップ、違う財布へのダメージ</h2>
-            <p>SE 3もSeries 11も、中身はどちらもS10チップ。処理速度も基本の操作感も大差はない。通知が来る、アプリが開く、文字盤が動く——その体感はほぼ同じだと思っていい。</p>
-            <p>差が出るのはそこから先だ。ディスプレイの明るさ、健康機能の深さ、バッテリーの持ち時間。見た目はほぼ同じ角丸の四角なのに、中に詰め込まれているセンサーの量がまるで違う。2万2000円の差は「性能」というより「保険の厚み」に近い。</p>
-
-            <h2>学生の生活に、その差はどう当たるか</h2>
-
-            <h3>健康機能：使う前から「ないと不安」にはならない</h3>
-            <p>心電図、血中酸素、高血圧の通知。Series 11だけが持つこの3つは、体に何か気になる兆候が出てから初めて価値を持つ機能だ。20代前半の体に、この3つが今すぐ必要になる場面は正直そう多くない。個人的には、この機能差だけで2万2000円を払う理由にするのは、学生の生活実態からすると早すぎると思う。</p>
-            <p>一方で睡眠時無呼吸の通知と皮膚温センサーはSE 3にもある。徹夜明けの生活リズムが荒れがちな学生にとって、実は一番刺さる機能はここだったりする。</p>
-
-            <h3>バッテリー：18時間か24時間か、講義の合間で差が出る</h3>
-            <p>SE 3の18時間は、朝7時に外して充電、夜まで使うと帰宅時点でギリギリ。1限から夜のバイトまでフル稼働する日は、途中で切れることがある。Series 11の24時間なら、その6時間分の余裕がそのまま「充電を忘れても平気」に変わる。バイトのシフトが不規則で毎日の生活時間が読めない人ほど、この差が効いてくる。</p>
-
-            <h3>耐久性：バイトも部活もするなら地味に効く</h3>
-            <p>Series 11のディスプレイガラスは耐擦傷性能が2倍になっている。飲食バイトの厨房、部活の練習、自転車通学——手首を酷使する生活を送っているなら、傷のつきにくさは見た目以上に体感差が出るポイントだ。</p>
-
-            <h2>2万2000円は「今すぐ使う機能」に払うか「保険」に払うか</h2>
-            <p>SE 3で足りるかどうかは、結局この一点に尽きる。心電図や血中酸素は「何かあったときのための保険」であって、日々の生活を便利にする機能ではない。対してバッテリー6時間分と耐擦傷ガラスは、毎日の生活で実際に触れる差だ。</p>
-            <p>「万が一の健康管理まで今からApple Watchに任せたい」なら、その2万2000円は保険料として妥当。「通知とSuicaと運動記録が快適に使えれば十分」なら、SE 3で完全に事足りる。ここを自分の生活に照らして決めるだけで、後悔はかなり減る。</p>
-
-            <h2 id="se3"><span class="h2-no">01</span>Apple Watch SE 3｜通知・Suica・運動記録なら、これで十分</h2>
-
-            <p class="fit-line">→ <strong>初めてのApple Watchで、予算重視の人</strong>に。</p>
-
-            <div class="pros-cons">
-              <div class="pc-box pros">
-                <p class="pc-title">良かった点</p>
-                <ul>
-                  <li><strong>Series 11と同じS10チップ。</strong>通知が来る、アプリが開く、文字盤が動く——日常の操作感に大差はない。</li>
-                  <li><strong>睡眠時無呼吸通知と皮膚温センサーは搭載。</strong>徹夜明けで生活リズムが荒れがちな学生には、実はここが一番刺さる機能だったりする。</li>
-                  <li><strong>初めてのApple Watchで、まず試したい人にちょうどいい価格。</strong>バイト代から捻出する予算重視の人にも現実的な選択肢になる。</li>
+              <div class="verdict-box">
+                <p class="verdict-label">この記事の結論</p>
+                <ul class="verdict-list">
+                  <li>
+                    <span class="v-for">初めてのApple Watchで、予算重視の人</span>
+                    <span class="v-name"><a href="#se3">Apple Watch SE 3</a><span class="v-best">BEST</span>
+                      <span class="v-spec">通知・Suica・運動記録が中心なら十分 — ¥42,800〜</span>
+                    </span>
+                  </li>
+                  <li>
+                    <span class="v-for">体調管理・バッテリー持ちを最優先したい人</span>
+                    <span class="v-name"><a href="#series11">Apple Watch Series 11</a>
+                      <span class="v-spec">心電図・血中酸素・高血圧通知に対応 — ¥64,800〜</span>
+                    </span>
+                  </li>
                 </ul>
               </div>
-              <div class="pc-box cons">
-                <p class="pc-title">気になった点</p>
-                <ul>
-                  <li><strong>心電図・血中酸素・高血圧パターン通知は非対応。</strong>体調に不安がある人には物足りない。</li>
-                  <li><strong>バッテリーは最大18時間で、フル稼働の日はギリギリ。</strong>1限から夜のバイトまで動く日は途中で切れることがある。</li>
-                </ul>
+            </section>
+            <section class="pv-panel" id="sec-1">
+              <h2>スペック徹底比較</h2>
+              <div class="compare-grid">
+                <div class="compare-card pick">
+                  <p class="role">学生に推し</p>
+                  <img src="../images/apple-watch-se3.jpg" alt="Apple Watch SE 3 ミッドナイト">
+                  <p class="name">Apple Watch SE 3</p>
+                  <p class="price">¥42,800〜</p>
+                  <ul class="mini-specs">
+                    <li>S10チップ</li>
+                    <li>常時表示OLED（Ion-X）</li>
+                    <li>バッテリー最大18時間</li>
+                  </ul>
+                  <a href="#se3" class="jump">詳細へ ↓</a>
+                </div>
+                <div class="compare-card">
+                  <p class="role">健康機能を重視</p>
+                  <img src="../images/apple-watch-series11.jpg" alt="Apple Watch Series 11">
+                  <p class="name">Apple Watch Series 11</p>
+                  <p class="price">¥64,800〜</p>
+                  <ul class="mini-specs">
+                    <li>心電図・血中酸素対応</li>
+                    <li>LTPO3常時表示OLED</li>
+                    <li>バッテリー最大24時間</li>
+                  </ul>
+                  <a href="#series11" class="jump">詳細へ ↓</a>
+                </div>
               </div>
-            </div>
 
-            <p class="product-cta"><a href="https://www.amazon.co.jp/dp/B0FQFLQHP7/?tag=taijp-22" target="_blank" rel="noopener" class="btn-product primary">Apple Watch SE 3をAmazonで見る</a></p>
-
-            <h2 id="series11"><span class="h2-no">02</span>Apple Watch Series 11｜体調管理まで任せたい人の一台</h2>
-
-            <p class="fit-line">→ <strong>持病や体調の不安があり、バッテリー持ちも妥協したくない人</strong>に。</p>
-
-            <div class="pros-cons">
-              <div class="pc-box pros">
-                <p class="pc-title">良かった点</p>
-                <ul>
-                  <li><strong>心電図・血中酸素・高血圧パターン通知に対応。</strong>体に気になる兆候が出たときに価値を持つ、いわば「保険」の機能が揃う。</li>
-                  <li><strong>バッテリーは最大24時間。</strong>SE 3より6時間長く、生活時間が不規則でも「充電を忘れても平気」に変わる。</li>
-                  <li><strong>ディスプレイガラスの耐擦傷性能が2倍。</strong>飲食バイトの厨房や部活の練習、自転車通学など手首を酷使する生活でも安心感がある。</li>
-                </ul>
+              <div class="compare-table-wrap">
+                <table class="compare-table">
+                  <thead>
+                    <tr>
+                      <th>項目</th>
+                      <th>SE 3<span class="th-best">BEST</span></th>
+                      <th>Series 11</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th>参考価格</th>
+                      <td class="is-compact" data-label="SE 3"><span class="best">¥42,800〜</span></td>
+                      <td class="is-compact" data-label="Series 11">¥64,800〜</td>
+                    </tr>
+                    <tr>
+                      <th>チップ</th>
+                      <td class="is-compact" data-label="SE 3">S10</td>
+                      <td class="is-compact" data-label="Series 11">S10</td>
+                    </tr>
+                    <tr>
+                      <th>ディスプレイ</th>
+                      <td data-label="SE 3">常時表示OLED（Ion-X）</td>
+                      <td data-label="Series 11">LTPO3常時表示OLED・耐擦傷性2倍のIon-X</td>
+                    </tr>
+                    <tr>
+                      <th>心電図アプリ</th>
+                      <td class="is-compact" data-label="SE 3">—</td>
+                      <td class="is-compact" data-label="Series 11">対応</td>
+                    </tr>
+                    <tr>
+                      <th>血中酸素</th>
+                      <td class="is-compact" data-label="SE 3">—</td>
+                      <td class="is-compact" data-label="Series 11">対応</td>
+                    </tr>
+                    <tr>
+                      <th>高血圧パターン通知</th>
+                      <td class="is-compact" data-label="SE 3">—</td>
+                      <td class="is-compact" data-label="Series 11">対応（新機能）</td>
+                    </tr>
+                    <tr>
+                      <th>睡眠時無呼吸通知</th>
+                      <td class="is-compact" data-label="SE 3">対応</td>
+                      <td class="is-compact" data-label="Series 11">対応</td>
+                    </tr>
+                    <tr>
+                      <th>皮膚温センサー</th>
+                      <td class="is-compact" data-label="SE 3">対応</td>
+                      <td class="is-compact" data-label="Series 11">対応</td>
+                    </tr>
+                    <tr>
+                      <th>ダブルタップ操作</th>
+                      <td class="is-compact" data-label="SE 3">対応</td>
+                      <td class="is-compact" data-label="Series 11">対応</td>
+                    </tr>
+                    <tr>
+                      <th>バッテリー（通常）</th>
+                      <td class="is-compact" data-label="SE 3">最大18時間</td>
+                      <td class="is-compact" data-label="Series 11"><span class="best">最大24時間</span></td>
+                    </tr>
+                    <tr>
+                      <th>バッテリー（低電力）</th>
+                      <td class="is-compact" data-label="SE 3">最大32時間</td>
+                      <td class="is-compact" data-label="Series 11"><span class="best">最大38時間</span></td>
+                    </tr>
+                    <tr>
+                      <th>高速充電</th>
+                      <td data-label="SE 3">15分で最大8時間分</td>
+                      <td data-label="Series 11">15分で最大8時間分</td>
+                    </tr>
+                    <tr>
+                      <th>ケースサイズ</th>
+                      <td data-label="SE 3">40mm／44mm（アルミ）</td>
+                      <td data-label="Series 11">42mm／46mm（アルミ・チタニウム）</td>
+                    </tr>
+                    <tr>
+                      <th>耐水性能</th>
+                      <td data-label="SE 3">IPX8・50m耐水</td>
+                      <td data-label="Series 11">IPX6X・50m耐水</td>
+                    </tr>
+                    <tr>
+                      <th>総合スコア</th>
+                      <td class="is-compact" data-label="SE 3"><span class="best">9.3 / 10</span></td>
+                      <td class="is-compact" data-label="Series 11">8.8 / 10</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
-              <div class="pc-box cons">
-                <p class="pc-title">気になった点</p>
-                <ul>
-                  <li><strong>SE 3より2万2000円高い。</strong>心電図や血中酸素は、使わないまま数年経つ人も珍しくない機能でもある。</li>
-                  <li><strong>学生の生活実態からすると、健康の重い管理機能はまだ必要ないケースも多い。</strong>体調管理を本格的にしたい人向けの一台と割り切ったほうがいい。</li>
-                </ul>
+              <p class="table-note">太字は2モデルの中でもっとも優れる値。「—」は執筆時点で確認できなかった、あるいは非搭載の項目。価格は変動するため購入前に必ず最新価格を確認してほしい。</p>
+            </section>
+            <section class="pv-panel" id="sec-2">
+              <h2>同じチップ、違う財布へのダメージ</h2>
+              <p>SE 3もSeries 11も、中身はどちらもS10チップ。処理速度も基本の操作感も大差はない。通知が来る、アプリが開く、文字盤が動く——その体感はほぼ同じだと思っていい。</p>
+              <p>差が出るのはそこから先だ。ディスプレイの明るさ、健康機能の深さ、バッテリーの持ち時間。見た目はほぼ同じ角丸の四角なのに、中に詰め込まれているセンサーの量がまるで違う。2万2000円の差は「性能」というより「保険の厚み」に近い。</p>
+            </section>
+            <section class="pv-panel" id="sec-3">
+              <h2>学生の生活に、その差はどう当たるか</h2>
+              <h3>健康機能：使う前から「ないと不安」にはならない</h3>
+              <p>心電図、血中酸素、高血圧の通知。Series 11だけが持つこの3つは、体に何か気になる兆候が出てから初めて価値を持つ機能だ。20代前半の体に、この3つが今すぐ必要になる場面は正直そう多くない。個人的には、この機能差だけで2万2000円を払う理由にするのは、学生の生活実態からすると早すぎると思う。</p>
+              <p>一方で睡眠時無呼吸の通知と皮膚温センサーはSE 3にもある。徹夜明けの生活リズムが荒れがちな学生にとって、実は一番刺さる機能はここだったりする。</p>
+
+              <h3>バッテリー：18時間か24時間か、講義の合間で差が出る</h3>
+              <p>SE 3の18時間は、朝7時に外して充電、夜まで使うと帰宅時点でギリギリ。1限から夜のバイトまでフル稼働する日は、途中で切れることがある。Series 11の24時間なら、その6時間分の余裕がそのまま「充電を忘れても平気」に変わる。バイトのシフトが不規則で毎日の生活時間が読めない人ほど、この差が効いてくる。</p>
+
+              <h3>耐久性：バイトも部活もするなら地味に効く</h3>
+              <p>Series 11のディスプレイガラスは耐擦傷性能が2倍になっている。飲食バイトの厨房、部活の練習、自転車通学——手首を酷使する生活を送っているなら、傷のつきにくさは見た目以上に体感差が出るポイントだ。</p>
+            </section>
+            <section class="pv-panel" id="sec-4">
+              <h2>2万2000円は「今すぐ使う機能」に払うか「保険」に払うか</h2>
+              <p>SE 3で足りるかどうかは、結局この一点に尽きる。心電図や血中酸素は「何かあったときのための保険」であって、日々の生活を便利にする機能ではない。対してバッテリー6時間分と耐擦傷ガラスは、毎日の生活で実際に触れる差だ。</p>
+              <p>「万が一の健康管理まで今からApple Watchに任せたい」なら、その2万2000円は保険料として妥当。「通知とSuicaと運動記録が快適に使えれば十分」なら、SE 3で完全に事足りる。ここを自分の生活に照らして決めるだけで、後悔はかなり減る。</p>
+            </section>
+            <section class="pv-panel" id="sec-5">
+              <h2 id="se3"><span class="h2-no">01</span>Apple Watch SE 3｜通知・Suica・運動記録なら、これで十分</h2>
+              <p class="fit-line">→ <strong>初めてのApple Watchで、予算重視の人</strong>に。</p>
+
+              <div class="pros-cons">
+                <div class="pc-box pros">
+                  <p class="pc-title">良かった点</p>
+                  <ul>
+                    <li><strong>Series 11と同じS10チップ。</strong>通知が来る、アプリが開く、文字盤が動く——日常の操作感に大差はない。</li>
+                    <li><strong>睡眠時無呼吸通知と皮膚温センサーは搭載。</strong>徹夜明けで生活リズムが荒れがちな学生には、実はここが一番刺さる機能だったりする。</li>
+                    <li><strong>初めてのApple Watchで、まず試したい人にちょうどいい価格。</strong>バイト代から捻出する予算重視の人にも現実的な選択肢になる。</li>
+                  </ul>
+                </div>
+                <div class="pc-box cons">
+                  <p class="pc-title">気になった点</p>
+                  <ul>
+                    <li><strong>心電図・血中酸素・高血圧パターン通知は非対応。</strong>体調に不安がある人には物足りない。</li>
+                    <li><strong>バッテリーは最大18時間で、フル稼働の日はギリギリ。</strong>1限から夜のバイトまで動く日は途中で切れることがある。</li>
+                  </ul>
+                </div>
               </div>
-            </div>
 
-            <p class="product-cta"><a href="https://www.amazon.co.jp/dp/B0FQGP2P41/?tag=taijp-22" target="_blank" rel="noopener" class="btn-product">Apple Watch Series 11をAmazonで見る</a></p>
+              <p class="product-cta"><a href="https://www.amazon.co.jp/dp/B0FQFLQHP7/?tag=taijp-22" target="_blank" rel="noopener" class="btn-product primary">Apple Watch SE 3をAmazonで見る</a></p>
+            </section>
+            <section class="pv-panel" id="sec-6">
+              <h2 id="series11"><span class="h2-no">02</span>Apple Watch Series 11｜体調管理まで任せたい人の一台</h2>
+              <p class="fit-line">→ <strong>持病や体調の不安があり、バッテリー持ちも妥協したくない人</strong>に。</p>
 
-            <h2>どちらを選ぶべきか</h2>
+              <div class="pros-cons">
+                <div class="pc-box pros">
+                  <p class="pc-title">良かった点</p>
+                  <ul>
+                    <li><strong>心電図・血中酸素・高血圧パターン通知に対応。</strong>体に気になる兆候が出たときに価値を持つ、いわば「保険」の機能が揃う。</li>
+                    <li><strong>バッテリーは最大24時間。</strong>SE 3より6時間長く、生活時間が不規則でも「充電を忘れても平気」に変わる。</li>
+                    <li><strong>ディスプレイガラスの耐擦傷性能が2倍。</strong>飲食バイトの厨房や部活の練習、自転車通学など手首を酷使する生活でも安心感がある。</li>
+                  </ul>
+                </div>
+                <div class="pc-box cons">
+                  <p class="pc-title">気になった点</p>
+                  <ul>
+                    <li><strong>SE 3より2万2000円高い。</strong>心電図や血中酸素は、使わないまま数年経つ人も珍しくない機能でもある。</li>
+                    <li><strong>学生の生活実態からすると、健康の重い管理機能はまだ必要ないケースも多い。</strong>体調管理を本格的にしたい人向けの一台と割り切ったほうがいい。</li>
+                  </ul>
+                </div>
+              </div>
 
-            <p>学生という条件だけで見るなら、SE 3で十分満足できるケースが大半だ。心電図や血中酸素は、使わないまま3年経つ人も珍しくない。逆に体調管理に不安があったり、バッテリー持ちで妥協したくない人は、Series 11の2万2000円を「安心を買うコスト」として割り切っていい。</p>
+              <p class="product-cta"><a href="https://www.amazon.co.jp/dp/B0FQGP2P41/?tag=taijp-22" target="_blank" rel="noopener" class="btn-product">Apple Watch Series 11をAmazonで見る</a></p>
+            </section>
+            <section class="pv-panel" id="sec-7">
+              <h2>どちらを選ぶべきか</h2>
+              <p>学生という条件だけで見るなら、SE 3で十分満足できるケースが大半だ。心電図や血中酸素は、使わないまま3年経つ人も珍しくない。逆に体調管理に不安があったり、バッテリー持ちで妥協したくない人は、Series 11の2万2000円を「安心を買うコスト」として割り切っていい。</p>
 
-            <p>Amazonにはスチューデント向けの特典ページがある。学生の場合は購入前に一度目を通しておくと、思わぬ割引や特典に気づけることがある。</p>
+              <p>Amazonにはスチューデント向けの特典ページがある。学生の場合は購入前に一度目を通しておくと、思わぬ割引や特典に気づけることがある。</p>
 
-            <div class="student-cta">
-              <p class="lead">学生なら、まずはPrime Studentをチェック。</p>
-              <a href="https://www.amazon.co.jp/b?node=2410972051&tag=techsnap-22" target="_blank" rel="noopener" class="student-btn">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zm0 13.5L4.5 12.5 12 8.5l7.5 4-7.5 4zM5 13.18v3.82c0 1.1 3.13 3 7 3s7-1.9 7-3v-3.82L12 17l-7-3.82z"/></svg>
-                Prime Student（旧Amazon Student）を見てみる
-              </a>
-              <p class="note">※学生確認の上、登録は無料です。詳細条件はPrime Studentのページでご確認ください。</p>
-            </div>
-
+              <div class="student-cta">
+                <p class="lead">学生なら、まずはPrime Studentをチェック。</p>
+                <a href="https://www.amazon.co.jp/b?node=2410972051&tag=techsnap-22" target="_blank" rel="noopener" class="student-btn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zm0 13.5L4.5 12.5 12 8.5l7.5 4-7.5 4zM5 13.18v3.82c0 1.1 3.13 3 7 3s7-1.9 7-3v-3.82L12 17l-7-3.82z"/></svg>
+                  Prime Student（旧Amazon Student）を見てみる
+                </a>
+                <p class="note">※学生確認の上、登録は無料です。詳細条件はPrime Studentのページでご確認ください。</p>
+              </div>
+            </section>
           </div>
         </article>
 
         <!-- サイドバー -->
-        <aside class="sidebar">
+        <aside class="sidebar" id="pv-summary">
 
           <div class="sidebar-card">
             <h3>スコア比較</h3>
@@ -582,5 +595,6 @@
   </footer>
 
   <script src="../js/main.js"></script>
+  <script src="../js/article-v2.js" defer></script>
 </body>
 </html>
